@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="920" viewBox="0 0 900 920" role="img" aria-label="Dekorativní silueta lezecké stěny a lezce">
+ <defs><linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b80b5" stop-opacity=".32"/><stop offset="1" stop-color="#8fd1f3" stop-opacity=".04"/></linearGradient></defs>
+ <path d="M210 0H900V920H80L180 754L110 613L220 418L170 266Z" fill="url(#wall)" stroke="#77c7ed" stroke-opacity=".12" stroke-width="3"/>
+ <g fill="#a1e2fa" fill-opacity=".18" stroke="#9fdbfa" stroke-opacity=".16" stroke-width="3">
+ <path d="M350 115q30-16 46 12l-15 19-44 1-15-17Z"/><path d="M660 195l46-22 17 20-30 30-45-5Z"/><path d="M470 326l45-17 26 20-20 27-48 2Z"/><path d="M745 400l35-13 18 18-21 34-32-3Z"/><path d="M256 514l39-15 24 16-14 29-52 3Z"/><path d="M594 643l36-13 20 24-23 27-47-10Z"/><path d="M390 778l54-20 25 24-19 27-58-4Z"/>
+ </g>
+ <path d="M518 46 C502 142 563 193 574 245 C600 333 551 410 573 520 C591 616 582 724 623 825" stroke="#a9eaff" stroke-width="4" stroke-opacity=".2" fill="none" stroke-dasharray="6 13"/>
+ <g fill="#032441" opacity=".7" stroke="#032441" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="541" cy="284" r="39" stroke="none"/>
+  <path d="M542 347 L510 450 L584 516" fill="none" stroke-width="45"/>
+  <path d="M525 384 L458 322 L418 329" fill="none" stroke-width="25"/>
+  <path d="M543 392 L616 340 L672 346" fill="none" stroke-width="25"/>
+  <path d="M565 490 L483 552 L448 623" fill="none" stroke-width="32"/>
+  <path d="M574 500 L652 559 L690 620" fill="none" stroke-width="32"/>
+ </g>
+ <g stroke="#85c9f0" opacity=".4" stroke-width="4" fill="none"><path d="M540 248Q553 173 510 99"/><circle cx="515" cy="95" r="7"/></g>
+</svg>
