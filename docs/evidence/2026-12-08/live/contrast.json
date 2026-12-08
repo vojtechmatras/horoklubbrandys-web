@@ -1,0 +1,558 @@
+{
+  "method": "Minimum pixel contrast in each text node range against rendered screenshot with only text colors hidden; background/contact surfaces preserved; browser DPR=1",
+  "results": [
+    {
+      "name": "desktop",
+      "minimumContrast": 5.216,
+      "details": [
+        {
+          "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+          "minimumContrast": 11.397,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "horoklubbrandys.cz",
+          "minimumContrast": 9.428,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "HOROKLUB BRANDÝS NAD LABEM, Z.S.",
+          "minimumContrast": 8.109,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "Připravujeme pro vás",
+          "minimumContrast": 8.558,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "nové klubové stránky.",
+          "minimumContrast": 5.216,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "Lezení, pohyb, dobrodružství a radost ze společných zážitků.",
+          "minimumContrast": 9.201,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "✉",
+          "minimumContrast": 9.057,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "NAPIŠTE NÁM",
+          "minimumContrast": 7.859,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "horoklub@email.cz",
+          "minimumContrast": 12.421,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "↗",
+          "minimumContrast": 8.436,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+          "minimumContrast": 7.869,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "V pohybu. Společně. S radostí.",
+          "minimumContrast": 6.979,
+          "threshold": 4.5,
+          "pass": true
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "mobile",
+      "minimumContrast": 4.609,
+      "details": [
+        {
+          "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+          "minimumContrast": 11.123,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "horoklubbrandys.cz",
+          "minimumContrast": 10.122,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "HOROKLUB BRANDÝS NAD LABEM, Z.S.",
+          "minimumContrast": 4.609,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "Připravujeme pro vás",
+          "minimumContrast": 7.226,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "nové klubové stránky.",
+          "minimumContrast": 4.709,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "Lezení, pohyb, dobrodružství a radost ze společných zážitků.",
+          "minimumContrast": 7.241,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "✉",
+          "minimumContrast": 8.225,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "NAPIŠTE NÁM",
+          "minimumContrast": 6.766,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "horoklub@email.cz",
+          "minimumContrast": 11.138,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "↗",
+          "minimumContrast": 7.255,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+          "minimumContrast": 6.785,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "V pohybu. Společně. S radostí.",
+          "minimumContrast": 6.695,
+          "threshold": 4.5,
+          "pass": true
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "narrow",
+      "minimumContrast": 4.597,
+      "details": [
+        {
+          "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+          "minimumContrast": 11.104,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "horoklubbrandys.cz",
+          "minimumContrast": 10.274,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "HOROKLUB BRANDÝS NAD LABEM, Z.S.",
+          "minimumContrast": 4.597,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "Připravujeme pro vás",
+          "minimumContrast": 7.546,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "nové klubové stránky.",
+          "minimumContrast": 5.334,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "Lezení, pohyb, dobrodružství a radost ze společných zážitků.",
+          "minimumContrast": 8.734,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "✉",
+          "minimumContrast": 7.789,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "NAPIŠTE NÁM",
+          "minimumContrast": 6.965,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "horoklub@email.cz",
+          "minimumContrast": 10.978,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "↗",
+          "minimumContrast": 7.371,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+          "minimumContrast": 6.62,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "V pohybu. Společně. S radostí.",
+          "minimumContrast": 6.601,
+          "threshold": 4.5,
+          "pass": true
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "tablet",
+      "minimumContrast": 4.667,
+      "details": [
+        {
+          "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+          "minimumContrast": 11.518,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "horoklubbrandys.cz",
+          "minimumContrast": 9.863,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "HOROKLUB BRANDÝS NAD LABEM, Z.S.",
+          "minimumContrast": 6.887,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "Připravujeme pro vás",
+          "minimumContrast": 7.418,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "nové klubové stránky.",
+          "minimumContrast": 4.667,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "Lezení, pohyb, dobrodružství a radost ze společných zážitků.",
+          "minimumContrast": 7.233,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "✉",
+          "minimumContrast": 8.235,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "NAPIŠTE NÁM",
+          "minimumContrast": 6.761,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "horoklub@email.cz",
+          "minimumContrast": 10.299,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "↗",
+          "minimumContrast": 6.803,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+          "minimumContrast": 7.08,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "V pohybu. Společně. S radostí.",
+          "minimumContrast": 7.051,
+          "threshold": 4.5,
+          "pass": true
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "wide",
+      "minimumContrast": 7.008,
+      "details": [
+        {
+          "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+          "minimumContrast": 11.245,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "horoklubbrandys.cz",
+          "minimumContrast": 9.561,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "HOROKLUB BRANDÝS NAD LABEM, Z.S.",
+          "minimumContrast": 8.01,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "Připravujeme pro vás",
+          "minimumContrast": 11.245,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "nové klubové stránky.",
+          "minimumContrast": 7.008,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "Lezení, pohyb, dobrodružství a radost ze společných zážitků.",
+          "minimumContrast": 10.975,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "✉",
+          "minimumContrast": 8.917,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "NAPIŠTE NÁM",
+          "minimumContrast": 7.747,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "horoklub@email.cz",
+          "minimumContrast": 12.397,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "↗",
+          "minimumContrast": 8.329,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+          "minimumContrast": 8.176,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "V pohybu. Společně. S radostí.",
+          "minimumContrast": 7.179,
+          "threshold": 4.5,
+          "pass": true
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "breakpoint",
+      "minimumContrast": 5.075,
+      "details": [
+        {
+          "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+          "minimumContrast": 11.245,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "horoklubbrandys.cz",
+          "minimumContrast": 9.688,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "HOROKLUB BRANDÝS NAD LABEM, Z.S.",
+          "minimumContrast": 5.366,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "Připravujeme pro vás",
+          "minimumContrast": 7.952,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "nové klubové stránky.",
+          "minimumContrast": 5.075,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "Lezení, pohyb, dobrodružství a radost ze společných zážitků.",
+          "minimumContrast": 8.074,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "✉",
+          "minimumContrast": 8.696,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "NAPIŠTE NÁM",
+          "minimumContrast": 7.539,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "horoklub@email.cz",
+          "minimumContrast": 11.884,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "↗",
+          "minimumContrast": 7.988,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+          "minimumContrast": 7.08,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "V pohybu. Společně. S radostí.",
+          "minimumContrast": 6.979,
+          "threshold": 4.5,
+          "pass": true
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "laptop",
+      "minimumContrast": 5.206,
+      "details": [
+        {
+          "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+          "minimumContrast": 11.518,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "horoklubbrandys.cz",
+          "minimumContrast": 9.428,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "HOROKLUB BRANDÝS NAD LABEM, Z.S.",
+          "minimumContrast": 8.125,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "Připravujeme pro vás",
+          "minimumContrast": 8.541,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "nové klubové stránky.",
+          "minimumContrast": 5.206,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "Lezení, pohyb, dobrodružství a radost ze společných zážitků.",
+          "minimumContrast": 9.211,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "✉",
+          "minimumContrast": 8.945,
+          "threshold": 3,
+          "pass": true
+        },
+        {
+          "text": "NAPIŠTE NÁM",
+          "minimumContrast": 7.859,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "horoklub@email.cz",
+          "minimumContrast": 12.421,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "↗",
+          "minimumContrast": 8.436,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+          "minimumContrast": 7.588,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "text": "V pohybu. Společně. S radostí.",
+          "minimumContrast": 6.979,
+          "threshold": 4.5,
+          "pass": true
+        }
+      ],
+      "status": "PASS"
+    }
+  ]
+}

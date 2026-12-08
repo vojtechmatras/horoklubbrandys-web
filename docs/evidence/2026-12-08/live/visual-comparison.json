@@ -1,0 +1,85 @@
+[
+  {
+    "name": "desktop",
+    "pixelIdentical": false,
+    "changedPixels": 101,
+    "totalPixels": 1440000,
+    "maxChannelDifference": 1,
+    "differenceBounds": [
+      51,
+      164,
+      1163,
+      785
+    ],
+    "browserMetricsIdentical": true
+  },
+  {
+    "name": "mobile",
+    "pixelIdentical": false,
+    "changedPixels": 1,
+    "totalPixels": 329160,
+    "maxChannelDifference": 1,
+    "differenceBounds": [
+      307,
+      538,
+      308,
+      539
+    ],
+    "browserMetricsIdentical": true
+  },
+  {
+    "name": "narrow",
+    "pixelIdentical": true,
+    "changedPixels": 0,
+    "totalPixels": 271680,
+    "maxChannelDifference": 0,
+    "differenceBounds": null,
+    "browserMetricsIdentical": true
+  },
+  {
+    "name": "tablet",
+    "pixelIdentical": false,
+    "changedPixels": 1615,
+    "totalPixels": 750000,
+    "maxChannelDifference": 1,
+    "differenceBounds": [
+      0,
+      224,
+      388,
+      805
+    ],
+    "browserMetricsIdentical": true
+  },
+  {
+    "name": "wide",
+    "pixelIdentical": false,
+    "changedPixels": 10,
+    "totalPixels": 2073600,
+    "maxChannelDifference": 1,
+    "differenceBounds": [
+      992,
+      230,
+      1599,
+      650
+    ],
+    "browserMetricsIdentical": true
+  },
+  {
+    "name": "breakpoint",
+    "pixelIdentical": true,
+    "changedPixels": 0,
+    "totalPixels": 675900,
+    "maxChannelDifference": 0,
+    "differenceBounds": null,
+    "browserMetricsIdentical": true
+  },
+  {
+    "name": "laptop",
+    "pixelIdentical": true,
+    "changedPixels": 0,
+    "totalPixels": 1323654,
+    "maxChannelDifference": 0,
+    "differenceBounds": null,
+    "browserMetricsIdentical": true
+  }
+]

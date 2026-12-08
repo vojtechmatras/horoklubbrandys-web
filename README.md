@@ -3,9 +3,9 @@
 Statická stránka pro https://horoklubbrandys.cz v samostatném veřejném repozitáři `vojtechmatras/horoklubbrandys-web`.
 HTML/CSS bez JavaScriptu, databáze, cookies, analytiky, externích fontů a odkazů na interní aplikace.
 
-## Aktuální kandidát – 8. 12. 2026
+## Produkční stav – 8. 12. 2026
 
-**Kandidát po opravě CSS: LOCAL vizuální a responzivní akceptace PASS. Produkční ověření následuje po merge přesného kandidáta PR #1.**
+**OVĚŘENO V PRODUKCI:** PR #1 sloučen z přesného kandidáta `37de54d7dda9ab1f6f729aca8efebbde2bf56d03`, release main `d0c72b1546a6b03657b6a06d8143ab509ed8d05d`. GitHub Pages SUCCESS; živá doména HTTP 200, shoda 5/5 souborů a 7/7 browser scénářů PASS.
 Souhlas vlastníka pokrývá obě změny po úspěšné kontrole; není potřeba jej opakovat.
 
 - Originální pozadí z portálu výsledků: PNG blob `3d0dde1d6105c339b9849dcecde15ce53d85c6df`, beze změny bajtů.

@@ -1,0 +1,37 @@
+[
+  {
+    "path": "index.html",
+    "status": 200,
+    "actual": "1fc3d792d3eeb51b32eeff5c61d83504652d8616",
+    "expected": "1fc3d792d3eeb51b32eeff5c61d83504652d8616",
+    "match": true
+  },
+  {
+    "path": "styles.css",
+    "status": 200,
+    "actual": "70427d7445b9d2c72783cf213d0256779fe17eb4",
+    "expected": "70427d7445b9d2c72783cf213d0256779fe17eb4",
+    "match": true
+  },
+  {
+    "path": "assets/logo-horoklub.png",
+    "status": 200,
+    "actual": "64af3222c03e96ead2edc27e2eef9d2685ddd7ea",
+    "expected": "64af3222c03e96ead2edc27e2eef9d2685ddd7ea",
+    "match": true
+  },
+  {
+    "path": "assets/pozadi-portal-vysledku.png",
+    "status": 200,
+    "actual": "3d0dde1d6105c339b9849dcecde15ce53d85c6df",
+    "expected": "3d0dde1d6105c339b9849dcecde15ce53d85c6df",
+    "match": true
+  },
+  {
+    "path": "assets/favicon.png",
+    "status": 200,
+    "actual": "fdf7a74abbf9328999744e9deb146aa1e561e818",
+    "expected": "fdf7a74abbf9328999744e9deb146aa1e561e818",
+    "match": true
+  }
+]
