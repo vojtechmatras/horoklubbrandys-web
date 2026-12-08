@@ -5,12 +5,12 @@ HTML/CSS bez JavaScriptu, databáze, cookies, analytiky, externích fontů a odk
 
 ## Aktuální kandidát – 8. 12. 2026
 
-**BLOCKED / vizuální akceptace FAIL, PR #1 zůstává Draft. Žádný merge ani nové nasazení.**
+**Kandidát po opravě CSS: LOCAL vizuální a responzivní akceptace PASS. Produkční ověření následuje po merge přesného kandidáta PR #1.**
 Souhlas vlastníka pokrývá obě změny po úspěšné kontrole; není potřeba jej opakovat.
 
 - Originální pozadí z portálu výsledků: PNG blob `3d0dde1d6105c339b9849dcecde15ce53d85c6df`, beze změny bajtů.
 - Nové logo: deterministický převod originálu `Logo_velké.webp` 2048 × 1445 na bílou kresbu s průhledným pozadím. Bez změny tvaru, proporcí, rozlišení či CSS šířek 280/225 px.
-- Statická kontrola a browser technické kontroly 5/5 PASS; vizuálně zjištěn nevhodný ořez pozadí a nízký kontrast drobného textu na desktopu.
+- Statická kontrola, browser technické kontroly 7/7 a přímá vizuální kontrola PASS. Oprava se týká pouze CSS pozadí; dítě bez nevhodného ořezu, kontrast všech měřených textů nejméně 4,597:1.
 
 Podrobné důkazy, omezení, původ assetů a návratový bod jsou v [release checkpointu](docs/RELEASE_2026-12-08.md).
 Historický návrh v centrální dokumentaci není autoritativní zdroj této aplikace.
