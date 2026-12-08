@@ -1,0 +1,1618 @@
+[
+  {
+    "name": "home-desktop",
+    "minimum": 5.206,
+    "status": "PASS",
+    "details": [
+      {
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+        "ratio": 11.518,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 9.435,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "HOROKLUB BRANDÝS NAD LABEM, Z.S.",
+        "ratio": 8.125,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Připravujeme pro vás",
+        "ratio": 8.525,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "nové klubové stránky.",
+        "ratio": 5.206,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Lezení, pohyb, dobrodružství a radost ze společných zážitků.",
+        "ratio": 9.211,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "✉",
+        "ratio": 9.057,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "NAPIŠTE NÁM",
+        "ratio": 7.859,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 12.421,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 8.436,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 7.573,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "V pohybu. Společně. S radostí.",
+        "ratio": 6.979,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Klubové aplikace Horoklubu",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z. s., IČO 09666826, provozuje aplikace pro přihlášky a členst",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Portál měsíční uzávěrky propojuje docházku, odměny a účetní podklady. Oprávnění dospělí už",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Provozovatel a kontakt: Horoklub Brandýs nad Labem, z. s. ·",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 10.742,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Ochrana osobních údajů",
+        "ratio": 10.742,
+        "threshold": 4.5,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "home-mobile",
+    "minimum": 4.609,
+    "status": "PASS",
+    "details": [
+      {
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+        "ratio": 11.123,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 10.122,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "HOROKLUB BRANDÝS NAD LABEM, Z.S.",
+        "ratio": 4.609,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Připravujeme pro vás",
+        "ratio": 7.218,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "nové klubové stránky.",
+        "ratio": 4.757,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Lezení, pohyb, dobrodružství a radost ze společných zážitků.",
+        "ratio": 7.249,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "✉",
+        "ratio": 8.225,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "NAPIŠTE NÁM",
+        "ratio": 6.757,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 11.138,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 7.264,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 6.785,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "V pohybu. Společně. S radostí.",
+        "ratio": 6.695,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Klubové aplikace Horoklubu",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z. s., IČO 09666826, provozuje aplikace pro přihlášky a členst",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Portál měsíční uzávěrky propojuje docházku, odměny a účetní podklady. Oprávnění dospělí už",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Provozovatel a kontakt: Horoklub Brandýs nad Labem, z. s. ·",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 10.742,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Ochrana osobních údajů",
+        "ratio": 10.742,
+        "threshold": 4.5,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "home-narrow",
+    "minimum": 4.594,
+    "status": "PASS",
+    "details": [
+      {
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+        "ratio": 11.104,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 10.274,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "HOROKLUB BRANDÝS NAD LABEM, Z.S.",
+        "ratio": 4.594,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Připravujeme pro vás",
+        "ratio": 7.538,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "nové klubové stránky.",
+        "ratio": 5.324,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Lezení, pohyb, dobrodružství a radost ze společných zážitků.",
+        "ratio": 8.743,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "✉",
+        "ratio": 7.813,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "NAPIŠTE NÁM",
+        "ratio": 6.965,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 10.978,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 7.356,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 6.62,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "V pohybu. Společně. S radostí.",
+        "ratio": 6.593,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Klubové aplikace Horoklubu",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z. s., IČO 09666826, provozuje aplikace pro přihlášky a členst",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Portál měsíční uzávěrky propojuje docházku, odměny a účetní podklady. Oprávnění dospělí už",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Provozovatel a kontakt: Horoklub Brandýs nad Labem, z. s. ·",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 10.742,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Ochrana osobních údajů",
+        "ratio": 10.742,
+        "threshold": 4.5,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "home-breakpoint",
+    "minimum": 5.066,
+    "status": "PASS",
+    "details": [
+      {
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+        "ratio": 11.245,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 9.688,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "HOROKLUB BRANDÝS NAD LABEM, Z.S.",
+        "ratio": 5.377,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Připravujeme pro vás",
+        "ratio": 7.963,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "nové klubové stránky.",
+        "ratio": 5.066,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Lezení, pohyb, dobrodružství a radost ze společných zážitků.",
+        "ratio": 8.1,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "✉",
+        "ratio": 8.696,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "NAPIŠTE NÁM",
+        "ratio": 7.539,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 11.884,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 7.988,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 7.094,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "V pohybu. Společně. S radostí.",
+        "ratio": 6.979,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Klubové aplikace Horoklubu",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z. s., IČO 09666826, provozuje aplikace pro přihlášky a členst",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Portál měsíční uzávěrky propojuje docházku, odměny a účetní podklady. Oprávnění dospělí už",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Provozovatel a kontakt: Horoklub Brandýs nad Labem, z. s. ·",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 10.742,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Ochrana osobních údajů",
+        "ratio": 10.742,
+        "threshold": 4.5,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "privacy-desktop",
+    "minimum": 8.732,
+    "status": "PASS",
+    "details": [
+      {
+        "text": "Zpět na domovskou stránku",
+        "ratio": 10.873,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Ochrana osobních údajů",
+        "ratio": 12.174,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pracovní návrh ke schválení",
+        "ratio": 14.515,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Tento text není účinnou informací pro veřejnost. Obsahuje výslovně označené body k doplněn",
+        "ratio": 14.515,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "1. Správce a kontakt",
+        "ratio": 15.235,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Správcem osobních údajů je Horoklub Brandýs nad Labem, z. s., IČO 09666826, se sídlem Karl",
+        "ratio": 11.569,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Datum účinnosti a konečná verze budou uvedeny po schválení. Identifikace spolku a sídlo by",
+        "ratio": 11.437,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "2. K čemu klubové aplikace slouží",
+        "ratio": 14.883,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Horoklub používá aplikace pro správu přihlášek a členství, docházky, plateb a provozní kom",
+        "ratio": 11.415,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Veřejný web poskytuje informace o spolku a jeho aplikacích. Sám nevyžaduje přihlášení pomo",
+        "ratio": 11.283,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "3. Údaje, účely a právní základy",
+        "ratio": 14.555,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Podle konkrétní agendy jde zejména o identifikační a kontaktní údaje členů a jejich zástup",
+        "ratio": 11.15,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Návrh právních základů k potvrzení: vyřízení žádosti a členského či smluvního vztahu podle",
+        "ratio": 11.129,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Dobrovolná propagace a případné nezbytné zdravotní informace mají oddělené účely a právní ",
+        "ratio": 10.997,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "K rozhodnutí před zveřejněním: konečné přiřazení právních základů a konkrétních zákonných ",
+        "ratio": 10.997,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "4. Google účet, přístup a použití Google API",
+        "ratio": 13.969,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "U administrativních aplikací slouží základní profil a e-mail Google účtu k přihlášení a ur",
+        "ratio": 10.843,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "V měsíční uzávěrce aplikace běží pod oprávněními vykonávajícího účtu. Prostřednictvím Goog",
+        "ratio": 10.703,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Povolení k Disku Google je širší než přístup k jednomu souboru. Použití má být omezeno na ",
+        "ratio": 10.703,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Čtení e-mailové schránky není součástí doloženého workflow měsíční uzávěrky. Jiné klubové ",
+        "ratio": 10.572,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "5. Uložení, příjemci a předávání",
+        "ratio": 13.615,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Klubové evidence a výstupy se ukládají do používaných služeb Google. Přístup k nim má odpo",
+        "ratio": 10.572,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Podle účelu mohou nezbytné údaje získat oprávněné vedení spolku, trenéři v příslušném rozs",
+        "ratio": 10.441,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "K doplnění před zveřejněním: skutečný smluvní režim Google a dalších poskytovatelů, příslu",
+        "ratio": 10.42,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Veřejný web a společná favicon využívají GitHub Pages. Při jejich načtení poskytovatel při",
+        "ratio": 10.311,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "6. Pravidla pro data z Google API a Limited Use",
+        "ratio": 13.089,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Návrh závazku ke schválení: použití informací získaných z Google API a jejich předávání ji",
+        "ratio": 10.29,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Data mají sloužit pouze poskytování nebo zlepšování uživatelsky viditelných a uvedených fu",
+        "ratio": 10.174,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Před zveřejněním musí být doloženo, že skutečné použití, příjemci a lidský přístup uvedený",
+        "ratio": 10.153,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "7. Uchování a výmaz",
+        "ratio": 13.089,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Údaje se mají uchovávat po dobu nezbytnou pro konkrétní účel, zákonnou povinnost nebo dolo",
+        "ratio": 10.045,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Vlastník potvrdil návrh 12 měsíců pro náhradníky od přihlášky nebo posledního skutečného p",
+        "ratio": 10.025,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "K doplnění před zveřejněním: konečné lhůty a jejich počátky, skutečný cyklus záloh a logů,",
+        "ratio": 9.917,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "8. Vaše práva a odvolání oprávnění",
+        "ratio": 12.74,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Za podmínek GDPR můžete požadovat přístup, opravu, výmaz nebo omezení zpracování; v příslu",
+        "ratio": 9.79,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Právo vznést námitku: proti zpracování založenému na oprávněném zájmu můžete vznést námitk",
+        "ratio": 9.77,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Na žádost se odpovídá zpravidla do jednoho měsíce. Za podmínek GDPR lze tuto lhůtu prodlou",
+        "ratio": 9.77,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Propojení aplikace s Google účtem lze odvolat v nastavení přístupu třetích stran účtu Goog",
+        "ratio": 9.656,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "9. Rozhodování a změny informace",
+        "ratio": 12.437,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Samotná měsíční uzávěrka připravuje a zpracovává podklady; tento veřejný popis neznamená a",
+        "ratio": 9.636,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Verze návrhu je 0.1 ze dne 8. prosince 2026. Účinnost bude uvedena až po doplnění otevřený",
+        "ratio": 9.53,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Google API Services User Data Policy",
+        "ratio": 9.185,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "·",
+        "ratio": 9.917,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Správa propojení účtu Google",
+        "ratio": 8.951,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "·",
+        "ratio": 9.77,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Úřad pro ochranu osobních údajů",
+        "ratio": 8.732,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Domovská stránka Horoklubu",
+        "ratio": 9.185,
+        "threshold": 4.5,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "privacy-mobile",
+    "minimum": 8.487,
+    "status": "PASS",
+    "details": [
+      {
+        "text": "Zpět na domovskou stránku",
+        "ratio": 11.817,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Ochrana osobních údajů",
+        "ratio": 12.749,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pracovní návrh ke schválení",
+        "ratio": 14.515,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Tento text není účinnou informací pro veřejnost. Obsahuje výslovně označené body k doplněn",
+        "ratio": 14.515,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "1. Správce a kontakt",
+        "ratio": 15.625,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Správcem osobních údajů je Horoklub Brandýs nad Labem, z. s., IČO 09666826, se sídlem Karl",
+        "ratio": 12.469,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Datum účinnosti a konečná verze budou uvedeny po schválení. Identifikace spolku a sídlo by",
+        "ratio": 12.338,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "2. K čemu klubové aplikace slouží",
+        "ratio": 15.276,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Horoklub používá aplikace pro správu přihlášek a členství, docházky, plateb a provozní kom",
+        "ratio": 12.195,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Veřejný web poskytuje informace o spolku a jeho aplikacích. Sám nevyžaduje přihlášení pomo",
+        "ratio": 12.152,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "3. Údaje, účely a právní základy",
+        "ratio": 14.909,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Podle konkrétní agendy jde zejména o identifikační a kontaktní údaje členů a jejich zástup",
+        "ratio": 11.888,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Návrh právních základů k potvrzení: vyřízení žádosti a členského či smluvního vztahu podle",
+        "ratio": 11.756,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Dobrovolná propagace a případné nezbytné zdravotní informace mají oddělené účely a právní ",
+        "ratio": 11.713,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "K rozhodnutí před zveřejněním: konečné přiřazení právních základů a konkrétních zákonných ",
+        "ratio": 11.569,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "4. Google účet, přístup a použití Google API",
+        "ratio": 14.16,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "U administrativních aplikací slouží základní profil a e-mail Google účtu k přihlášení a ur",
+        "ratio": 11.415,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "V měsíční uzávěrce aplikace běží pod oprávněními vykonávajícího účtu. Prostřednictvím Goog",
+        "ratio": 11.283,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Povolení k Disku Google je širší než přístup k jednomu souboru. Použití má být omezeno na ",
+        "ratio": 11.129,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Čtení e-mailové schránky není součástí doloženého workflow měsíční uzávěrky. Jiné klubové ",
+        "ratio": 10.997,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "5. Uložení, příjemci a předávání",
+        "ratio": 13.452,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Klubové evidence a výstupy se ukládají do používaných služeb Google. Přístup k nim má odpo",
+        "ratio": 10.843,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Podle účelu mohou nezbytné údaje získat oprávněné vedení spolku, trenéři v příslušném rozs",
+        "ratio": 10.703,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "K doplnění před zveřejněním: skutečný smluvní režim Google a dalších poskytovatelů, příslu",
+        "ratio": 10.572,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Veřejný web a společná favicon využívají GitHub Pages. Při jejich načtení poskytovatel při",
+        "ratio": 10.572,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "6. Pravidla pro data z Google API a Limited Use",
+        "ratio": 12.927,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Návrh závazku ke schválení: použití informací získaných z Google API a jejich předávání ji",
+        "ratio": 10.42,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Data mají sloužit pouze poskytování nebo zlepšování uživatelsky viditelných a uvedených fu",
+        "ratio": 10.311,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Před zveřejněním musí být doloženo, že skutečné použití, příjemci a lidský přístup uvedený",
+        "ratio": 10.182,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "7. Uchování a výmaz",
+        "ratio": 12.74,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Údaje se mají uchovávat po dobu nezbytnou pro konkrétní účel, zákonnou povinnost nebo dolo",
+        "ratio": 10.153,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Vlastník potvrdil návrh 12 měsíců pro náhradníky od přihlášky nebo posledního skutečného p",
+        "ratio": 10.025,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "K doplnění před zveřejněním: konečné lhůty a jejich počátky, skutečný cyklus záloh a logů,",
+        "ratio": 9.917,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "8. Vaše práva a odvolání oprávnění",
+        "ratio": 12.278,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Za podmínek GDPR můžete požadovat přístup, opravu, výmaz nebo omezení zpracování; v příslu",
+        "ratio": 9.77,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Právo vznést námitku: proti zpracování založenému na oprávněném zájmu můžete vznést námitk",
+        "ratio": 9.656,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Na žádost se odpovídá zpravidla do jednoho měsíce. Za podmínek GDPR lze tuto lhůtu prodlou",
+        "ratio": 9.636,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Propojení aplikace s Google účtem lze odvolat v nastavení přístupu třetích stran účtu Goog",
+        "ratio": 9.53,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "9. Rozhodování a změny informace",
+        "ratio": 11.799,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Samotná měsíční uzávěrka připravuje a zpracovává podklady; tento veřejný popis neznamená a",
+        "ratio": 9.387,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Verze návrhu je 0.1 ze dne 8. prosince 2026. Účinnost bude uvedena až po doplnění otevřený",
+        "ratio": 9.387,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Google API Services User Data Policy",
+        "ratio": 8.6,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "·",
+        "ratio": 9.387,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Správa propojení účtu Google",
+        "ratio": 8.487,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "·",
+        "ratio": 9.387,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Úřad pro ochranu osobních údajů",
+        "ratio": 8.487,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Domovská stránka Horoklubu",
+        "ratio": 8.6,
+        "threshold": 4.5,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "privacy-narrow",
+    "minimum": 8.487,
+    "status": "PASS",
+    "details": [
+      {
+        "text": "Zpět na domovskou stránku",
+        "ratio": 11.817,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Ochrana osobních údajů",
+        "ratio": 12.77,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pracovní návrh ke schválení",
+        "ratio": 14.515,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Tento text není účinnou informací pro veřejnost. Obsahuje výslovně označené body k doplněn",
+        "ratio": 14.515,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "1. Správce a kontakt",
+        "ratio": 15.784,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Správcem osobních údajů je Horoklub Brandýs nad Labem, z. s., IČO 09666826, se sídlem Karl",
+        "ratio": 12.599,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Datum účinnosti a konečná verze budou uvedeny po schválení. Identifikace spolku a sídlo by",
+        "ratio": 12.469,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "2. K čemu klubové aplikace slouží",
+        "ratio": 15.438,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Horoklub používá aplikace pro správu přihlášek a členství, docházky, plateb a provozní kom",
+        "ratio": 12.326,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Veřejný web poskytuje informace o spolku a jeho aplikacích. Sám nevyžaduje přihlášení pomo",
+        "ratio": 12.174,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "3. Údaje, účely a právní základy",
+        "ratio": 15.072,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Podle konkrétní agendy jde zejména o identifikační a kontaktní údaje členů a jejich zástup",
+        "ratio": 12.021,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Návrh právních základů k potvrzení: vyřízení žádosti a členského či smluvního vztahu podle",
+        "ratio": 11.867,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Dobrovolná propagace a případné nezbytné zdravotní informace mají oddělené účely a právní ",
+        "ratio": 11.734,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "K rozhodnutí před zveřejněním: konečné přiřazení právních základů a konkrétních zákonných ",
+        "ratio": 11.602,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "4. Google účet, přístup a použití Google API",
+        "ratio": 14.337,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "U administrativních aplikací slouží základní profil a e-mail Google účtu k přihlášení a ur",
+        "ratio": 11.437,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "V měsíční uzávěrce aplikace běží pod oprávněními vykonávajícího účtu. Prostřednictvím Goog",
+        "ratio": 11.283,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Povolení k Disku Google je širší než přístup k jednomu souboru. Použití má být omezeno na ",
+        "ratio": 11.129,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Čtení e-mailové schránky není součástí doloženého workflow měsíční uzávěrky. Jiné klubové ",
+        "ratio": 10.997,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "5. Uložení, příjemci a předávání",
+        "ratio": 13.615,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Klubové evidence a výstupy se ukládají do používaných služeb Google. Přístup k nim má odpo",
+        "ratio": 10.865,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Podle účelu mohou nezbytné údaje získat oprávněné vedení spolku, trenéři v příslušném rozs",
+        "ratio": 10.703,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "K doplnění před zveřejněním: skutečný smluvní režim Google a dalších poskytovatelů, příslu",
+        "ratio": 10.703,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Veřejný web a společná favicon využívají GitHub Pages. Při jejich načtení poskytovatel při",
+        "ratio": 10.572,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "6. Pravidla pro data z Google API a Limited Use",
+        "ratio": 12.927,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Návrh závazku ke schválení: použití informací získaných z Google API a jejich předávání ji",
+        "ratio": 10.441,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Data mají sloužit pouze poskytování nebo zlepšování uživatelsky viditelných a uvedených fu",
+        "ratio": 10.311,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Před zveřejněním musí být doloženo, že skutečné použití, příjemci a lidský přístup uvedený",
+        "ratio": 10.174,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "7. Uchování a výmaz",
+        "ratio": 12.596,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Údaje se mají uchovávat po dobu nezbytnou pro konkrétní účel, zákonnou povinnost nebo dolo",
+        "ratio": 10.153,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Vlastník potvrdil návrh 12 měsíců pro náhradníky od přihlášky nebo posledního skutečného p",
+        "ratio": 10.025,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "K doplnění před zveřejněním: konečné lhůty a jejich počátky, skutečný cyklus záloh a logů,",
+        "ratio": 9.917,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "8. Vaše práva a odvolání oprávnění",
+        "ratio": 12.253,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Za podmínek GDPR můžete požadovat přístup, opravu, výmaz nebo omezení zpracování; v příslu",
+        "ratio": 9.77,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Právo vznést námitku: proti zpracování založenému na oprávněném zájmu můžete vznést námitk",
+        "ratio": 9.656,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Na žádost se odpovídá zpravidla do jednoho měsíce. Za podmínek GDPR lze tuto lhůtu prodlou",
+        "ratio": 9.636,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Propojení aplikace s Google účtem lze odvolat v nastavení přístupu třetích stran účtu Goog",
+        "ratio": 9.511,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "9. Rozhodování a změny informace",
+        "ratio": 11.775,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Samotná měsíční uzávěrka připravuje a zpracovává podklady; tento veřejný popis neznamená a",
+        "ratio": 9.387,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Verze návrhu je 0.1 ze dne 8. prosince 2026. Účinnost bude uvedena až po doplnění otevřený",
+        "ratio": 9.387,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Google API Services User Data Policy",
+        "ratio": 8.487,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "·",
+        "ratio": 9.263,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Správa propojení účtu Google",
+        "ratio": 8.487,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "·",
+        "ratio": 9.263,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Úřad pro ochranu osobních údajů",
+        "ratio": 8.487,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Domovská stránka Horoklubu",
+        "ratio": 8.487,
+        "threshold": 4.5,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "privacy-breakpoint",
+    "minimum": 8.6,
+    "status": "PASS",
+    "details": [
+      {
+        "text": "Zpět na domovskou stránku",
+        "ratio": 11.274,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Ochrana osobních údajů",
+        "ratio": 12.469,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pracovní návrh ke schválení",
+        "ratio": 14.515,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Tento text není účinnou informací pro veřejnost. Obsahuje výslovně označené body k doplněn",
+        "ratio": 14.515,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "1. Správce a kontakt",
+        "ratio": 15.464,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Správcem osobních údajů je Horoklub Brandýs nad Labem, z. s., IČO 09666826, se sídlem Karl",
+        "ratio": 12.021,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Datum účinnosti a konečná verze budou uvedeny po schválení. Identifikace spolku a sídlo by",
+        "ratio": 11.888,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "2. K čemu klubové aplikace slouží",
+        "ratio": 15.072,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Horoklub používá aplikace pro správu přihlášek a členství, docházky, plateb a provozní kom",
+        "ratio": 11.734,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Veřejný web poskytuje informace o spolku a jeho aplikacích. Sám nevyžaduje přihlášení pomo",
+        "ratio": 11.713,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "3. Údaje, účely a právní základy",
+        "ratio": 14.719,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Podle konkrétní agendy jde zejména o identifikační a kontaktní údaje členů a jejich zástup",
+        "ratio": 11.569,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Návrh právních základů k potvrzení: vyřízení žádosti a členského či smluvního vztahu podle",
+        "ratio": 11.415,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Dobrovolná propagace a případné nezbytné zdravotní informace mají oddělené účely a právní ",
+        "ratio": 11.283,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "K rozhodnutí před zveřejněním: konečné přiřazení právních základů a konkrétních zákonných ",
+        "ratio": 11.15,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "4. Google účet, přístup a použití Google API",
+        "ratio": 13.996,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "U administrativních aplikací slouží základní profil a e-mail Google účtu k přihlášení a ur",
+        "ratio": 10.997,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "V měsíční uzávěrce aplikace běží pod oprávněními vykonávajícího účtu. Prostřednictvím Goog",
+        "ratio": 10.975,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Povolení k Disku Google je širší než přístup k jednomu souboru. Použití má být omezeno na ",
+        "ratio": 10.843,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Čtení e-mailové schránky není součástí doloženého workflow měsíční uzávěrky. Jiné klubové ",
+        "ratio": 10.703,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "5. Uložení, příjemci a předávání",
+        "ratio": 13.615,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Klubové evidence a výstupy se ukládají do používaných služeb Google. Přístup k nim má odpo",
+        "ratio": 10.572,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Podle účelu mohou nezbytné údaje získat oprávněné vedení spolku, trenéři v příslušném rozs",
+        "ratio": 10.572,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "K doplnění před zveřejněním: skutečný smluvní režim Google a dalších poskytovatelů, příslu",
+        "ratio": 10.441,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Veřejný web a společná favicon využívají GitHub Pages. Při jejich načtení poskytovatel při",
+        "ratio": 10.42,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "6. Pravidla pro data z Google API a Limited Use",
+        "ratio": 12.927,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Návrh závazku ke schválení: použití informací získaných z Google API a jejich předávání ji",
+        "ratio": 10.29,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Data mají sloužit pouze poskytování nebo zlepšování uživatelsky viditelných a uvedených fu",
+        "ratio": 10.174,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Před zveřejněním musí být doloženo, že skutečné použití, příjemci a lidský přístup uvedený",
+        "ratio": 10.045,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "7. Uchování a výmaz",
+        "ratio": 12.927,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Údaje se mají uchovávat po dobu nezbytnou pro konkrétní účel, zákonnou povinnost nebo dolo",
+        "ratio": 10.025,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Vlastník potvrdil návrh 12 měsíců pro náhradníky od přihlášky nebo posledního skutečného p",
+        "ratio": 9.917,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "K doplnění před zveřejněním: konečné lhůty a jejich počátky, skutečný cyklus záloh a logů,",
+        "ratio": 9.897,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "8. Vaše práva a odvolání oprávnění",
+        "ratio": 12.437,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Za podmínek GDPR můžete požadovat přístup, opravu, výmaz nebo omezení zpracování; v příslu",
+        "ratio": 9.77,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Právo vznést námitku: proti zpracování založenému na oprávněném zájmu můžete vznést námitk",
+        "ratio": 9.656,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Na žádost se odpovídá zpravidla do jednoho měsíce. Za podmínek GDPR lze tuto lhůtu prodlou",
+        "ratio": 9.636,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Propojení aplikace s Google účtem lze odvolat v nastavení přístupu třetích stran účtu Goog",
+        "ratio": 9.53,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "9. Rozhodování a změny informace",
+        "ratio": 12.096,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Samotná měsíční uzávěrka připravuje a zpracovává podklady; tento veřejný popis neznamená a",
+        "ratio": 9.387,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Verze návrhu je 0.1 ze dne 8. prosince 2026. Účinnost bude uvedena až po doplnění otevřený",
+        "ratio": 9.387,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Google API Services User Data Policy",
+        "ratio": 8.847,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "·",
+        "ratio": 9.636,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Správa propojení účtu Google",
+        "ratio": 8.714,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "·",
+        "ratio": 9.511,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Úřad pro ochranu osobních údajů",
+        "ratio": 8.6,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Domovská stránka Horoklubu",
+        "ratio": 8.847,
+        "threshold": 4.5,
+        "pass": true
+      }
+    ]
+  }
+]

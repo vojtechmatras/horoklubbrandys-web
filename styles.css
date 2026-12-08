@@ -11,3 +11,22 @@ a{color:inherit}.page{min-height:100svh;display:flex;flex-direction:column;posit
 @media (max-width:750px){.top,.hero,.footer{width:calc(100% - 46px)}.top{min-height:77px}.domain{font-size:11px}.brand-mark{font-size:9px;letter-spacing:.1em}.wall{width:220%;top:53%;right:-5%;opacity:.08}.hero{align-items:flex-start;padding:57px 0 65px}.logo-wrap{width:231px}.logo{width:225px}.rule{margin:4px 0 25px}.eyebrow{font-size:10px;letter-spacing:.14em;margin-bottom:20px}h1{font-size:clamp(36px,8.6vw,51px);line-height:1.17;margin-bottom:23px}.lead{font-size:17px;line-height:1.6;margin-bottom:31px}.footer{align-items:flex-start;flex-direction:column;justify-content:center;gap:7px;min-height:90px;font-size:11px}}
 @media (max-width:350px){.top,.hero,.footer{width:calc(100% - 36px)}h1{font-size:34px}.contact{padding:14px}.contact strong{font-size:15px}}
 @media (prefers-reduced-motion:reduce){.contact{transition:none}}
+
+.app-info{width:min(1200px,calc(100% - 88px));margin:36px auto;padding:24px 28px;border:1px solid var(--edge);border-radius:16px;background:#082747;color:#d4e5f4;font-size:16px;line-height:1.7}
+.app-info h2,.legal-content h2{color:#f7fbff;font-size:24px;line-height:1.3;margin:0 0 16px}
+.app-info p{max-width:900px;margin:12px 0}
+.app-info a,.legal-content a{color:#a1e3ff;text-decoration:underline;text-underline-offset:3px}
+.app-info a:focus-visible,.legal-content a:focus-visible,.legal-nav a:focus-visible{outline:3px solid #a1e3ff;outline-offset:4px}
+.privacy-link{display:inline-block;padding:8px 0;font-weight:700}
+.legal-page{min-height:100svh;background:linear-gradient(124deg,#051d37,#082d51 54%,#0b395e)}
+.legal-nav,.legal-content{width:min(900px,calc(100% - 48px));margin-inline:auto}
+.legal-nav{padding:24px 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.legal-nav img{width:180px;height:auto;display:block}
+.legal-nav a{color:#a1e3ff;text-underline-offset:3px}
+.legal-content{padding:24px 0 60px;font-size:17px;line-height:1.75;color:#d4e5f4}
+.legal-content h1{font-size:clamp(32px,5vw,48px);line-height:1.2;letter-spacing:-.02em;margin:0 0 24px}
+.legal-content section{margin-top:30px}
+.legal-content p{margin:12px 0;overflow-wrap:anywhere}
+.draft-notice{border:1px solid #78c8ee;border-radius:12px;padding:18px 22px;background:#082747;color:#f7fbff}
+.legal-sources{padding-top:24px;border-top:1px solid var(--edge)}
+@media(max-width:750px){.app-info{width:calc(100% - 46px);padding:20px;margin-bottom:28px}.app-info h2,.legal-content h2{font-size:22px}.legal-content{font-size:16px}.legal-nav img{width:150px}}
