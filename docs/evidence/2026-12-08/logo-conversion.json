@@ -1,0 +1,15 @@
+{
+  "source_sha256": "36e2b054cdc96c24afbaf68a807eb27be273636ace530cffafd78c7a1e5062c0",
+  "output_sha256": "5796dee14b3800919d57fb6221cd048904c541a5f7f425001fb214d39cd21b89",
+  "dimensions": [
+    2048,
+    1445
+  ],
+  "formula": "RGB=(255,255,255); A=255-Pillow RGB.convert(L); no resize/crop/threshold",
+  "pixel_mapping": "PASS",
+  "background_corners": "transparent",
+  "alpha_range": [
+    0,
+    255
+  ]
+}
