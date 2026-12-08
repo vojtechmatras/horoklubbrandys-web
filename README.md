@@ -1,20 +1,26 @@
-# HOROKLUB – dočasná veřejná úvodní stránka
+# HOROKLUB – veřejná úvodní stránka
 
-**DRAFT / bez publikace, 8. 12. 2026.** Zdroje připravené pro samostatný veřejný repozitář a budoucí GitHub Pages na doméně `horoklubbrandys.cz`. Tato pracovní větev v soukromé dokumentaci není produkční hosting.
+Statická stránka pro https://horoklubbrandys.cz v samostatném veřejném repozitáři `vojtechmatras/horoklubbrandys-web`.
+HTML/CSS bez JavaScriptu, databáze, cookies, analytiky, externích fontů a odkazů na interní aplikace.
 
-Obsah: `index.html`, `styles.css`, `assets/logo-horoklub.png` (obrazový převod originálního loga, bílá kresba), `assets/favicon.png`, `assets/pozadi-portal-vysledku.png` (návrhový, nikoli referenční schválený motiv).
+## Aktuální kandidát – 8. 12. 2026
 
-Technologie: pouze HTML/CSS, žádný JavaScript, databáze, cookies, analytika, externí fonty ani externí služby. Nejsou obsaženy odkazy na interní HUB/CONTROL. Kontaktní `horoklub@email.cz` před veřejným vydáním potvrdit.
+**BLOCKED / vizuální akceptace FAIL, PR #1 zůstává Draft. Žádný merge ani nové nasazení.**
+Souhlas vlastníka pokrývá obě změny po úspěšné kontrole; není potřeba jej opakovat.
 
-Lokálně: `python -m http.server 8000` spuštěné v adresáři stránky a otevřít `http://127.0.0.1:8000/`, nebo přímo `index.html`.
+- Originální pozadí z portálu výsledků: PNG blob `3d0dde1d6105c339b9849dcecde15ce53d85c6df`, beze změny bajtů.
+- Nové logo: deterministický převod originálu `Logo_velké.webp` 2048 × 1445 na bílou kresbu s průhledným pozadím. Bez změny tvaru, proporcí, rozlišení či CSS šířek 280/225 px.
+- Statická kontrola a browser technické kontroly 5/5 PASS; vizuálně zjištěn nevhodný ořez pozadí a nízký kontrast drobného textu na desktopu.
 
-## Podmínky následné publikace
-1. Schválit design a ověřit reálné mobilní/desktopové zobrazení; motiv je nyní převzat z existujícího zdroje, před produkční změnou ověřit výslednou kompozici.
-2. Vytvořit samostatný **veřejný** GitHub repozitář (GitHub konektor v této relaci neumí repozitář vytvořit); nezasahovat do existujícího veřejného `horoklub-public-assets`.
-3. Přenést do jeho kořene sedm zdrojových souborů z této složky (HTML, CSS, 3 assety, README, test), bez interních dokumentů; aktivovat GitHub Pages až na základě schválení.
-4. Ověřit přidání a vlastnictví domény v Pages, DNS u WEDOSu včetně zachování e-mailových záznamů, následně samostatným souhlasem změnit jen webové DNS záznamy. Neprovádět změny NS, MX/TXT a nepublikovat CNAME před připraveným ověřením.
-5. Ověřit HTTPS, `www`, zobrazení na telefonu a favicon. Zapsat přesný release checkpoint do AREA 10.
+Podrobné důkazy, omezení, původ assetů a návratový bod jsou v [release checkpointu](docs/RELEASE_2026-12-08.md).
+Historický návrh v centrální dokumentaci není autoritativní zdroj této aplikace.
 
-Předchozí screenshot WEDOSu: 4 záznamy pro `@` a `*` (A/AAAA), bez zobrazených MX/TXT; aktuální live DNS a hosting se před nasazením znovu ověří.
+## Lokální kontrola
 
-**Stav:** LOCAL statické kontroly PASS; prohlížeč Chromium se zde nepodařilo spustit (NOT_TESTED). GitHub Pages, DNS, certifikát a produkce: NOT_DEPLOYED.
+`python check_static.py` ověří statické reference a základní kontrakty. `python -m http.server 8000` spustí místní náhled na http://127.0.0.1:8000/.
+Skutečná vizuální kontrola se provádí samostatně v prohlížeči; statický PASS ji nenahrazuje.
+
+## Publikace
+
+Po splnění vizuální akceptace zkontrolovat přesný HEAD/base a souběh, sloučit pouze ověřený kandidát, ověřit GitHub Pages deployment a shodu živých souborů.
+Tato úprava nemění DNS, HTTPS, CNAME, HUB, CONTROL ani jiné aplikace.

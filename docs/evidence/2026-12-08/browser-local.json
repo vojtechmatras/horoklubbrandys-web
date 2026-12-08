@@ -1,0 +1,275 @@
+{
+  "browser": "158.0.4370.61",
+  "results": [
+    {
+      "name": "desktop",
+      "metrics": {
+        "title": "Horoklub Brandýs nad Labem, z.s. | Připravujeme nové stránky",
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "logo": {
+          "x": 120,
+          "y": 161.5625,
+          "width": 280,
+          "height": 197.546875,
+          "naturalWidth": 2048,
+          "naturalHeight": 1445
+        },
+        "wall": {
+          "x": 468,
+          "y": 40,
+          "width": 1008,
+          "height": 940,
+          "naturalWidth": 2172
+        },
+        "contact": {
+          "x": 120,
+          "y": 741.421875,
+          "width": 276.6875,
+          "height": 75,
+          "href": "mailto:horoklub@email.cz"
+        },
+        "footer": {
+          "x": 120,
+          "y": 917,
+          "width": 1200,
+          "height": 83
+        },
+        "favicon": {
+          "url": "assets/favicon.png",
+          "width": 48,
+          "height": 48
+        },
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU\nhoroklubbrandys.cz\n\nHOROKLUB BRANDÝS NAD LABEM, Z.S.\n\nPřipravujeme pro vás\nnové klubové stránky.\n\nLezení, pohyb, dobrodružství a radost ze společných zážitků.\n\n✉\nNAPIŠTE NÁM\nhoroklub@email.cz\n↗\n© 2026 Horoklub Brandýs nad Labem, z.s.\nV pohybu. Společně. S radostí.",
+        "images": true,
+        "focused": "contact",
+        "focusOutline": "solid"
+      },
+      "baseline": {
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU\nhoroklubbrandys.cz\n\nHOROKLUB BRANDÝS NAD LABEM, Z.S.\n\nPřipravujeme pro vás\nnové klubové stránky.\n\nLezení, pohyb, dobrodružství a radost ze společných zážitků.\n\n✉\nNAPIŠTE NÁM\nhoroklub@email.cz\n↗\n© 2026 Horoklub Brandýs nad Labem, z.s.\nV pohybu. Společně. S radostí.",
+        "logoWidth": 280,
+        "links": [
+          "mailto:horoklub@email.cz"
+        ]
+      },
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "name": "mobile",
+      "metrics": {
+        "title": "Horoklub Brandýs nad Labem, z.s. | Připravujeme nové stránky",
+        "viewport": 390,
+        "scrollWidth": 390,
+        "logo": {
+          "x": 23,
+          "y": 134,
+          "width": 225,
+          "height": 158.75,
+          "naturalWidth": 2048,
+          "naturalHeight": 1445
+        },
+        "wall": {
+          "x": 117,
+          "y": 160.359375,
+          "width": 390,
+          "height": 573.90625,
+          "naturalWidth": 2172
+        },
+        "contact": {
+          "x": 23,
+          "y": 551.34375,
+          "width": 276.6875,
+          "height": 75,
+          "href": "mailto:horoklub@email.cz"
+        },
+        "footer": {
+          "x": 23,
+          "y": 754,
+          "width": 344,
+          "height": 90
+        },
+        "favicon": {
+          "url": "assets/favicon.png",
+          "width": 48,
+          "height": 48
+        },
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU\nhoroklubbrandys.cz\n\nHOROKLUB BRANDÝS NAD LABEM, Z.S.\n\nPřipravujeme pro vás\nnové klubové stránky.\n\nLezení, pohyb, dobrodružství a radost ze společných zážitků.\n\n✉\nNAPIŠTE NÁM\nhoroklub@email.cz\n↗\n© 2026 Horoklub Brandýs nad Labem, z.s.\nV pohybu. Společně. S radostí.",
+        "images": true,
+        "focused": "contact",
+        "focusOutline": "solid"
+      },
+      "baseline": {
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU\nhoroklubbrandys.cz\n\nHOROKLUB BRANDÝS NAD LABEM, Z.S.\n\nPřipravujeme pro vás\nnové klubové stránky.\n\nLezení, pohyb, dobrodružství a radost ze společných zážitků.\n\n✉\nNAPIŠTE NÁM\nhoroklub@email.cz\n↗\n© 2026 Horoklub Brandýs nad Labem, z.s.\nV pohybu. Společně. S radostí.",
+        "logoWidth": 225,
+        "links": [
+          "mailto:horoklub@email.cz"
+        ]
+      },
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "name": "narrow",
+      "metrics": {
+        "title": "Horoklub Brandýs nad Labem, z.s. | Připravujeme nové stránky",
+        "viewport": 320,
+        "scrollWidth": 320,
+        "logo": {
+          "x": 18,
+          "y": 134,
+          "width": 225,
+          "height": 158.75,
+          "naturalWidth": 2048,
+          "naturalHeight": 1445
+        },
+        "wall": {
+          "x": 96,
+          "y": 161.34375,
+          "width": 320,
+          "height": 577.4375,
+          "naturalWidth": 2172
+        },
+        "contact": {
+          "x": 18,
+          "y": 626.1875,
+          "width": 248.28125,
+          "height": 68,
+          "href": "mailto:horoklub@email.cz"
+        },
+        "footer": {
+          "x": 18,
+          "y": 759.1875,
+          "width": 284,
+          "height": 90
+        },
+        "favicon": {
+          "url": "assets/favicon.png",
+          "width": 48,
+          "height": 48
+        },
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU\nhoroklubbrandys.cz\n\nHOROKLUB BRANDÝS NAD LABEM, Z.S.\n\nPřipravujeme pro vás\nnové klubové stránky.\n\nLezení, pohyb, dobrodružství a radost ze společných zážitků.\n\n✉\nNAPIŠTE NÁM\nhoroklub@email.cz\n↗\n© 2026 Horoklub Brandýs nad Labem, z.s.\nV pohybu. Společně. S radostí.",
+        "images": true,
+        "focused": "contact",
+        "focusOutline": "solid"
+      },
+      "baseline": {
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU\nhoroklubbrandys.cz\n\nHOROKLUB BRANDÝS NAD LABEM, Z.S.\n\nPřipravujeme pro vás\nnové klubové stránky.\n\nLezení, pohyb, dobrodružství a radost ze společných zážitků.\n\n✉\nNAPIŠTE NÁM\nhoroklub@email.cz\n↗\n© 2026 Horoklub Brandýs nad Labem, z.s.\nV pohybu. Společně. S radostí.",
+        "logoWidth": 225,
+        "links": [
+          "mailto:horoklub@email.cz"
+        ]
+      },
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "name": "tablet",
+      "metrics": {
+        "title": "Horoklub Brandýs nad Labem, z.s. | Připravujeme nové stránky",
+        "viewport": 750,
+        "scrollWidth": 750,
+        "logo": {
+          "x": 23,
+          "y": 134,
+          "width": 225,
+          "height": 158.75,
+          "naturalWidth": 2048,
+          "naturalHeight": 1445
+        },
+        "wall": {
+          "x": 225,
+          "y": 190,
+          "width": 750,
+          "height": 680,
+          "naturalWidth": 2172
+        },
+        "contact": {
+          "x": 23,
+          "y": 559.25,
+          "width": 276.6875,
+          "height": 75,
+          "href": "mailto:horoklub@email.cz"
+        },
+        "footer": {
+          "x": 23,
+          "y": 910,
+          "width": 704,
+          "height": 90
+        },
+        "favicon": {
+          "url": "assets/favicon.png",
+          "width": 48,
+          "height": 48
+        },
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU\nhoroklubbrandys.cz\n\nHOROKLUB BRANDÝS NAD LABEM, Z.S.\n\nPřipravujeme pro vás\nnové klubové stránky.\n\nLezení, pohyb, dobrodružství a radost ze společných zážitků.\n\n✉\nNAPIŠTE NÁM\nhoroklub@email.cz\n↗\n© 2026 Horoklub Brandýs nad Labem, z.s.\nV pohybu. Společně. S radostí.",
+        "images": true,
+        "focused": "contact",
+        "focusOutline": "solid"
+      },
+      "baseline": {
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU\nhoroklubbrandys.cz\n\nHOROKLUB BRANDÝS NAD LABEM, Z.S.\n\nPřipravujeme pro vás\nnové klubové stránky.\n\nLezení, pohyb, dobrodružství a radost ze společných zážitků.\n\n✉\nNAPIŠTE NÁM\nhoroklub@email.cz\n↗\n© 2026 Horoklub Brandýs nad Labem, z.s.\nV pohybu. Společně. S radostí.",
+        "logoWidth": 225,
+        "links": [
+          "mailto:horoklub@email.cz"
+        ]
+      },
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "name": "wide",
+      "metrics": {
+        "title": "Horoklub Brandýs nad Labem, z.s. | Připravujeme nové stránky",
+        "viewport": 1920,
+        "scrollWidth": 1920,
+        "logo": {
+          "x": 360,
+          "y": 201.5625,
+          "width": 280,
+          "height": 197.546875,
+          "naturalWidth": 2048,
+          "naturalHeight": 1445
+        },
+        "wall": {
+          "x": 918,
+          "y": 43.1875,
+          "width": 1050,
+          "height": 1015.1875,
+          "naturalWidth": 2172
+        },
+        "contact": {
+          "x": 360,
+          "y": 781.421875,
+          "width": 276.6875,
+          "height": 75,
+          "href": "mailto:horoklub@email.cz"
+        },
+        "footer": {
+          "x": 360,
+          "y": 997,
+          "width": 1200,
+          "height": 83
+        },
+        "favicon": {
+          "url": "assets/favicon.png",
+          "width": 48,
+          "height": 48
+        },
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU\nhoroklubbrandys.cz\n\nHOROKLUB BRANDÝS NAD LABEM, Z.S.\n\nPřipravujeme pro vás\nnové klubové stránky.\n\nLezení, pohyb, dobrodružství a radost ze společných zážitků.\n\n✉\nNAPIŠTE NÁM\nhoroklub@email.cz\n↗\n© 2026 Horoklub Brandýs nad Labem, z.s.\nV pohybu. Společně. S radostí.",
+        "images": true,
+        "focused": "contact",
+        "focusOutline": "solid"
+      },
+      "baseline": {
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU\nhoroklubbrandys.cz\n\nHOROKLUB BRANDÝS NAD LABEM, Z.S.\n\nPřipravujeme pro vás\nnové klubové stránky.\n\nLezení, pohyb, dobrodružství a radost ze společných zážitků.\n\n✉\nNAPIŠTE NÁM\nhoroklub@email.cz\n↗\n© 2026 Horoklub Brandýs nad Labem, z.s.\nV pohybu. Společně. S radostí.",
+        "logoWidth": 280,
+        "links": [
+          "mailto:horoklub@email.cz"
+        ]
+      },
+      "errors": [],
+      "status": "PASS"
+    }
+  ]
+}
