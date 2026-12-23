@@ -1,0 +1,10 @@
+{
+  "url": "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1103233&typ=PLATNY",
+  "date": "2026-12-23",
+  "status": 200,
+  "ico_match": true,
+  "court_match": true,
+  "case_match": true,
+  "name_match": true,
+  "purpose_match": true
+}

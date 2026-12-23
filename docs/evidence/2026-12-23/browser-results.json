@@ -1,0 +1,714 @@
+{
+  "browser": "159.0.4402.55",
+  "zoomMethod": "200% reflow equivalent for a 1366x768 viewport:683x384 CSS px at DPR2; not a claim of manual browser toolbar zoom",
+  "results": [
+    {
+      "name": "320",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 568,
+          "dpr": 1
+        },
+        "scrollWidth": 320,
+        "images": true,
+        "logo": {
+          "x": 18,
+          "y": 137,
+          "width": 225,
+          "height": 158.75,
+          "naturalWidth": 2048,
+          "naturalHeight": 1445
+        },
+        "wall": {
+          "x": -368,
+          "y": 349.8125,
+          "width": 704,
+          "height": 234.65625,
+          "opacity": "0.08",
+          "objectFit": "contain"
+        },
+        "favicon": {
+          "width": 48,
+          "height": 48
+        },
+        "headings": [
+          {
+            "tag": "H1",
+            "text": "Lezeme spolu.Rosteme spolu."
+          },
+          {
+            "tag": "H2",
+            "text": "Naše poslání"
+          },
+          {
+            "tag": "H2",
+            "text": "Co děláme"
+          },
+          {
+            "tag": "H3",
+            "text": "Lezecké kroužky"
+          },
+          {
+            "tag": "H3",
+            "text": "Sportovní tréninky"
+          },
+          {
+            "tag": "H3",
+            "text": "Klubové závody"
+          },
+          {
+            "tag": "H2",
+            "text": "Kontakt a údaje spolku"
+          }
+        ],
+        "contact": {
+          "x": 18,
+          "y": 658.40625,
+          "width": 248.28125,
+          "height": 68
+        },
+        "registry": {
+          "x": 39,
+          "y": 2873.484375,
+          "width": 242,
+          "height": 72
+        },
+        "registryHref": "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1103233&typ=PLATNY",
+        "mainCount": 1,
+        "cards": [
+          {
+            "x": 18,
+            "y": 1310.09375,
+            "width": 284,
+            "height": 187.140625
+          },
+          {
+            "x": 18,
+            "y": 1513.234375,
+            "width": 284,
+            "height": 187.140625
+          },
+          {
+            "x": 18,
+            "y": 1716.375,
+            "width": 284,
+            "height": 187.140625
+          }
+        ],
+        "css": {
+          "rules": 88,
+          "declarations": 590,
+          "unsupported": []
+        },
+        "keyboard": [
+          {
+            "href": "mailto:horoklub@email.cz",
+            "outline": "solid"
+          },
+          {
+            "href": "mailto:horoklub@email.cz",
+            "outline": "solid"
+          },
+          {
+            "href": "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1103233&typ=PLATNY",
+            "outline": "solid"
+          }
+        ],
+        "skipLink": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "390",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1
+        },
+        "scrollWidth": 390,
+        "images": true,
+        "logo": {
+          "x": 23,
+          "y": 134,
+          "width": 225,
+          "height": 158.75,
+          "naturalWidth": 2048,
+          "naturalHeight": 1445
+        },
+        "wall": {
+          "x": -448.5,
+          "y": 328.734375,
+          "width": 858,
+          "height": 286,
+          "opacity": "0.08",
+          "objectFit": "contain"
+        },
+        "favicon": {
+          "width": 48,
+          "height": 48
+        },
+        "headings": [
+          {
+            "tag": "H1",
+            "text": "Lezeme spolu.Rosteme spolu."
+          },
+          {
+            "tag": "H2",
+            "text": "Naše poslání"
+          },
+          {
+            "tag": "H2",
+            "text": "Co děláme"
+          },
+          {
+            "tag": "H3",
+            "text": "Lezecké kroužky"
+          },
+          {
+            "tag": "H3",
+            "text": "Sportovní tréninky"
+          },
+          {
+            "tag": "H3",
+            "text": "Klubové závody"
+          },
+          {
+            "tag": "H2",
+            "text": "Kontakt a údaje spolku"
+          }
+        ],
+        "contact": {
+          "x": 23,
+          "y": 660.09375,
+          "width": 276.6875,
+          "height": 75
+        },
+        "registry": {
+          "x": 48,
+          "y": 2730.390625,
+          "width": 294,
+          "height": 72
+        },
+        "registryHref": "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1103233&typ=PLATNY",
+        "mainCount": 1,
+        "cards": [
+          {
+            "x": 23,
+            "y": 1259.28125,
+            "width": 344,
+            "height": 165.390625
+          },
+          {
+            "x": 23,
+            "y": 1440.671875,
+            "width": 344,
+            "height": 195.140625
+          },
+          {
+            "x": 23,
+            "y": 1651.8125,
+            "width": 344,
+            "height": 195.140625
+          }
+        ],
+        "css": {
+          "rules": 88,
+          "declarations": 590,
+          "unsupported": []
+        },
+        "keyboard": [
+          {
+            "href": "mailto:horoklub@email.cz",
+            "outline": "solid"
+          },
+          {
+            "href": "mailto:horoklub@email.cz",
+            "outline": "solid"
+          },
+          {
+            "href": "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1103233&typ=PLATNY",
+            "outline": "solid"
+          }
+        ],
+        "skipLink": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "768",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024,
+          "dpr": 1
+        },
+        "scrollWidth": 768,
+        "images": true,
+        "logo": {
+          "x": 44,
+          "y": 203.171875,
+          "width": 280,
+          "height": 197.546875,
+          "naturalWidth": 2048,
+          "naturalHeight": 1445
+        },
+        "wall": {
+          "x": -192,
+          "y": 352,
+          "width": 960,
+          "height": 320,
+          "opacity": "0.2",
+          "objectFit": "contain"
+        },
+        "favicon": {
+          "width": 48,
+          "height": 48
+        },
+        "headings": [
+          {
+            "tag": "H1",
+            "text": "Lezeme spolu.Rosteme spolu."
+          },
+          {
+            "tag": "H2",
+            "text": "Naše poslání"
+          },
+          {
+            "tag": "H2",
+            "text": "Co děláme"
+          },
+          {
+            "tag": "H3",
+            "text": "Lezecké kroužky"
+          },
+          {
+            "tag": "H3",
+            "text": "Sportovní tréninky"
+          },
+          {
+            "tag": "H3",
+            "text": "Klubové závody"
+          },
+          {
+            "tag": "H2",
+            "text": "Kontakt a údaje spolku"
+          }
+        ],
+        "contact": {
+          "x": 44,
+          "y": 723.828125,
+          "width": 276.6875,
+          "height": 75
+        },
+        "registry": {
+          "x": 81,
+          "y": 2852.046875,
+          "width": 324.15625,
+          "height": 44
+        },
+        "registryHref": "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1103233&typ=PLATNY",
+        "mainCount": 1,
+        "cards": [
+          {
+            "x": 44,
+            "y": 1412.6875,
+            "width": 680,
+            "height": 176.890625
+          },
+          {
+            "x": 44,
+            "y": 1611.578125,
+            "width": 680,
+            "height": 176.890625
+          },
+          {
+            "x": 44,
+            "y": 1810.46875,
+            "width": 680,
+            "height": 176.890625
+          }
+        ],
+        "css": {
+          "rules": 88,
+          "declarations": 590,
+          "unsupported": []
+        },
+        "keyboard": [
+          {
+            "href": "mailto:horoklub@email.cz",
+            "outline": "solid"
+          },
+          {
+            "href": "mailto:horoklub@email.cz",
+            "outline": "solid"
+          },
+          {
+            "href": "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1103233&typ=PLATNY",
+            "outline": "solid"
+          }
+        ],
+        "skipLink": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "1366",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1366,
+          "height": 768,
+          "dpr": 1
+        },
+        "scrollWidth": 1366,
+        "images": true,
+        "logo": {
+          "x": 83,
+          "y": 146,
+          "width": 280,
+          "height": 197.546875,
+          "naturalWidth": 2048,
+          "naturalHeight": 1445
+        },
+        "wall": {
+          "x": -341.5,
+          "y": 236.140625,
+          "width": 1707.5,
+          "height": 569.15625,
+          "opacity": "0.2",
+          "objectFit": "contain"
+        },
+        "favicon": {
+          "width": 48,
+          "height": 48
+        },
+        "headings": [
+          {
+            "tag": "H1",
+            "text": "Lezeme spolu.Rosteme spolu."
+          },
+          {
+            "tag": "H2",
+            "text": "Naše poslání"
+          },
+          {
+            "tag": "H2",
+            "text": "Co děláme"
+          },
+          {
+            "tag": "H3",
+            "text": "Lezecké kroužky"
+          },
+          {
+            "tag": "H3",
+            "text": "Sportovní tréninky"
+          },
+          {
+            "tag": "H3",
+            "text": "Klubové závody"
+          },
+          {
+            "tag": "H2",
+            "text": "Kontakt a údaje spolku"
+          }
+        ],
+        "contact": {
+          "x": 83,
+          "y": 798.453125,
+          "width": 276.6875,
+          "height": 75
+        },
+        "registry": {
+          "x": 120,
+          "y": 2214.6875,
+          "width": 324.15625,
+          "height": 44
+        },
+        "registryHref": "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1103233&typ=PLATNY",
+        "mainCount": 1,
+        "cards": [
+          {
+            "x": 83,
+            "y": 1427.453125,
+            "width": 385.328125,
+            "height": 208.390625
+          },
+          {
+            "x": 490.328125,
+            "y": 1427.453125,
+            "width": 385.328125,
+            "height": 208.390625
+          },
+          {
+            "x": 897.65625,
+            "y": 1427.453125,
+            "width": 385.34375,
+            "height": 208.390625
+          }
+        ],
+        "css": {
+          "rules": 88,
+          "declarations": 590,
+          "unsupported": []
+        },
+        "keyboard": [
+          {
+            "href": "mailto:horoklub@email.cz",
+            "outline": "solid"
+          },
+          {
+            "href": "mailto:horoklub@email.cz",
+            "outline": "solid"
+          },
+          {
+            "href": "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1103233&typ=PLATNY",
+            "outline": "solid"
+          }
+        ],
+        "skipLink": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "1920",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080,
+          "dpr": 1
+        },
+        "scrollWidth": 1920,
+        "images": true,
+        "logo": {
+          "x": 360,
+          "y": 165.265625,
+          "width": 280,
+          "height": 197.546875,
+          "naturalWidth": 2048,
+          "naturalHeight": 1445
+        },
+        "wall": {
+          "x": 120,
+          "y": 240,
+          "width": 1800,
+          "height": 600,
+          "opacity": "0.2",
+          "objectFit": "contain"
+        },
+        "favicon": {
+          "width": 48,
+          "height": 48
+        },
+        "headings": [
+          {
+            "tag": "H1",
+            "text": "Lezeme spolu.Rosteme spolu."
+          },
+          {
+            "tag": "H2",
+            "text": "Naše poslání"
+          },
+          {
+            "tag": "H2",
+            "text": "Co děláme"
+          },
+          {
+            "tag": "H3",
+            "text": "Lezecké kroužky"
+          },
+          {
+            "tag": "H3",
+            "text": "Sportovní tréninky"
+          },
+          {
+            "tag": "H3",
+            "text": "Klubové závody"
+          },
+          {
+            "tag": "H2",
+            "text": "Kontakt a údaje spolku"
+          }
+        ],
+        "contact": {
+          "x": 360,
+          "y": 817.71875,
+          "width": 276.6875,
+          "height": 75
+        },
+        "registry": {
+          "x": 397,
+          "y": 2253.234375,
+          "width": 324.15625,
+          "height": 44
+        },
+        "registryHref": "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1103233&typ=PLATNY",
+        "mainCount": 1,
+        "cards": [
+          {
+            "x": 360,
+            "y": 1466,
+            "width": 385.328125,
+            "height": 208.390625
+          },
+          {
+            "x": 767.328125,
+            "y": 1466,
+            "width": 385.328125,
+            "height": 208.390625
+          },
+          {
+            "x": 1174.65625,
+            "y": 1466,
+            "width": 385.34375,
+            "height": 208.390625
+          }
+        ],
+        "css": {
+          "rules": 88,
+          "declarations": 590,
+          "unsupported": []
+        },
+        "keyboard": [
+          {
+            "href": "mailto:horoklub@email.cz",
+            "outline": "solid"
+          },
+          {
+            "href": "mailto:horoklub@email.cz",
+            "outline": "solid"
+          },
+          {
+            "href": "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1103233&typ=PLATNY",
+            "outline": "solid"
+          }
+        ],
+        "skipLink": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "zoom200",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 683,
+          "height": 384,
+          "dpr": 2
+        },
+        "scrollWidth": 683,
+        "images": true,
+        "logo": {
+          "x": 23,
+          "y": 134,
+          "width": 225,
+          "height": 158.75,
+          "naturalWidth": 2048,
+          "naturalHeight": 1445
+        },
+        "wall": {
+          "x": -785.453125,
+          "y": 196.6796875,
+          "width": 1502.59375,
+          "height": 500.859375,
+          "opacity": "0.08",
+          "objectFit": "contain"
+        },
+        "favicon": {
+          "width": 48,
+          "height": 48
+        },
+        "headings": [
+          {
+            "tag": "H1",
+            "text": "Lezeme spolu.Rosteme spolu."
+          },
+          {
+            "tag": "H2",
+            "text": "Naše poslání"
+          },
+          {
+            "tag": "H2",
+            "text": "Co děláme"
+          },
+          {
+            "tag": "H3",
+            "text": "Lezecké kroužky"
+          },
+          {
+            "tag": "H3",
+            "text": "Sportovní tréninky"
+          },
+          {
+            "tag": "H3",
+            "text": "Klubové závody"
+          },
+          {
+            "tag": "H2",
+            "text": "Kontakt a údaje spolku"
+          }
+        ],
+        "contact": {
+          "x": 23,
+          "y": 613.625,
+          "width": 276.6875,
+          "height": 75
+        },
+        "registry": {
+          "x": 48,
+          "y": 2535.171875,
+          "width": 324.15625,
+          "height": 44
+        },
+        "registryHref": "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1103233&typ=PLATNY",
+        "mainCount": 1,
+        "cards": [
+          {
+            "x": 23,
+            "y": 1183.0625,
+            "width": 637,
+            "height": 165.390625
+          },
+          {
+            "x": 23,
+            "y": 1364.453125,
+            "width": 637,
+            "height": 165.390625
+          },
+          {
+            "x": 23,
+            "y": 1545.84375,
+            "width": 637,
+            "height": 165.390625
+          }
+        ],
+        "css": {
+          "rules": 88,
+          "declarations": 590,
+          "unsupported": []
+        },
+        "keyboard": [
+          {
+            "href": "mailto:horoklub@email.cz",
+            "outline": "solid"
+          },
+          {
+            "href": "mailto:horoklub@email.cz",
+            "outline": "solid"
+          },
+          {
+            "href": "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1103233&typ=PLATNY",
+            "outline": "solid"
+          }
+        ],
+        "skipLink": "PASS"
+      },
+      "errors": []
+    }
+  ]
+}
