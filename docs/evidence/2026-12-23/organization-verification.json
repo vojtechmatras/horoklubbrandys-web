@@ -1,0 +1,26 @@
+{
+  "retrieved": "2026-12-23",
+  "source": "https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty-vr/09666826",
+  "ico": "09666826",
+  "name": "Horoklub Brandýs nad Labem, z.s.",
+  "address": "Karla Tájka 1501, Brandýs nad Labem, 25001 Brandýs nad Labem-Stará Boleslav",
+  "legalForm": "706",
+  "formed": "2020-12-05",
+  "case": [
+    {
+      "datumZapisu": "2020-12-05",
+      "soud": "MSPH",
+      "oddil": "L",
+      "vlozka": 74063
+    }
+  ],
+  "activities": {
+    "ucel": [
+      {
+        "datumZapisu": "2020-12-05",
+        "hodnota": "Dobrovolné, neziskové spolčení fyzických a právnických osob provozujících nebo podporujících sport, tělovýchovu a ostatní související osvětovou činnost. Spolek se zaměřuje zejména na podporu sportovního lezení a horolezectví v Brandýse nad Labem a v přilehlém okolí"
+      }
+    ]
+  },
+  "updated": "2026-10-31"
+}

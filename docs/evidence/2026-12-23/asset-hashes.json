@@ -1,0 +1,17 @@
+[
+  {
+    "path": "assets/logo-horoklub.png",
+    "git_blob": "64af3222c03e96ead2edc27e2eef9d2685ddd7ea",
+    "sha256": "5796dee14b3800919d57fb6221cd048904c541a5f7f425001fb214d39cd21b89"
+  },
+  {
+    "path": "assets/pozadi-portal-vysledku.png",
+    "git_blob": "3d0dde1d6105c339b9849dcecde15ce53d85c6df",
+    "sha256": "cbd46e70a1b1ea6b97242f58716f595649718c3e792a9dca23bb833245386b20"
+  },
+  {
+    "path": "assets/favicon.png",
+    "git_blob": "fdf7a74abbf9328999744e9deb146aa1e561e818",
+    "sha256": "6cd835a4dba6dff8daa656cc0e2241c3672864c81b314d6dff4f4427dd7a4a5c"
+  }
+]

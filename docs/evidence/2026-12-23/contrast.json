@@ -1,0 +1,1844 @@
+[
+  {
+    "name": "320",
+    "minimum": 4.691,
+    "status": "PASS",
+    "details": [
+      {
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+        "ratio": 11.245,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 12.315,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "NEZISKOVÝ SPORTOVNÍ SPOLEK",
+        "ratio": 5.075,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Lezeme spolu.",
+        "ratio": 7.89,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Rosteme spolu.",
+        "ratio": 4.691,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Jsme neziskový sportovní spolek, který podporuje sportovní lezení",
+        "ratio": 7.043,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "✉",
+        "ratio": 7.789,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "NAPIŠTE NÁM",
+        "ratio": 6.965,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 10.978,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 7.356,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 6.606,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "V pohybu. Společně. S radostí.",
+        "ratio": 6.525,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "POHYB · DŮVĚRA · SPOLEČNĚ",
+        "ratio": 8.9,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Naše poslání",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Naším cílem je vytvářet prostředí, ve kterém si děti a mládež moh",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Co děláme",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "01",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Lezecké kroužky",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pro děti od začátečníků po pokročilé.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "02",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Sportovní tréninky",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Zaměřujeme se na techniku, koordinaci, sílu a vytrvalost.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "03",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Klubové závody",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pořádáme klubové závody a kontrolní měření.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "SPOLEK A JEHO VEŘEJNÝ WEB",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Kontakt a údaje spolku",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Web",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "provozuje",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Jsme neziskový spolek zaměřený na podporu sportovního lezení a ho",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 9.589,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Oficiální název",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Právní forma",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Spolek",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "IČO",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "09666826",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Sídlo",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Karla Tájka 1501",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "250 01 Brandýs nad Labem-Stará Boleslav",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Vznik spolku",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "5. 12. 2020",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Spolkový rejstřík",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Městský soud v Praze",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Oddíl L, vložka 74063",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Ověřit spolek v oficiálním veřejném rejstříku",
+        "ratio": 9.589,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 9.589,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 8.717,
+        "threshold": 4.5,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "390",
+    "minimum": 4.821,
+    "status": "PASS",
+    "details": [
+      {
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+        "ratio": 11.123,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 10.414,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "NEZISKOVÝ SPORTOVNÍ SPOLEK",
+        "ratio": 5.475,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Lezeme spolu.",
+        "ratio": 7.978,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Rosteme spolu.",
+        "ratio": 4.821,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Jsme neziskový sportovní spolek, který podporuje sportovní lezení",
+        "ratio": 6.933,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "✉",
+        "ratio": 7.997,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "NAPIŠTE NÁM",
+        "ratio": 7.057,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 11.103,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 7.455,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 6.709,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "V pohybu. Společně. S radostí.",
+        "ratio": 6.695,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "POHYB · DŮVĚRA · SPOLEČNĚ",
+        "ratio": 8.9,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Naše poslání",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Naším cílem je vytvářet prostředí, ve kterém si děti a mládež moh",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Co děláme",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "01",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Lezecké kroužky",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pro děti od začátečníků po pokročilé.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "02",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Sportovní tréninky",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Zaměřujeme se na techniku, koordinaci, sílu a vytrvalost.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "03",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Klubové závody",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pořádáme klubové závody a kontrolní měření.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "SPOLEK A JEHO VEŘEJNÝ WEB",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Kontakt a údaje spolku",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Web",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "provozuje",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Jsme neziskový spolek zaměřený na podporu sportovního lezení a ho",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 9.589,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Oficiální název",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Právní forma",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Spolek",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "IČO",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "09666826",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Sídlo",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Karla Tájka 1501",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "250 01 Brandýs nad Labem-Stará Boleslav",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Vznik spolku",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "5. 12. 2020",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Spolkový rejstřík",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Městský soud v Praze",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Oddíl L, vložka 74063",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Ověřit spolek v oficiálním veřejném rejstříku",
+        "ratio": 9.589,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 9.589,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 8.717,
+        "threshold": 4.5,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "768",
+    "minimum": 6.261,
+    "status": "PASS",
+    "details": [
+      {
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+        "ratio": 11.366,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 9.836,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "NEZISKOVÝ SPORTOVNÍ SPOLEK",
+        "ratio": 6.866,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Lezeme spolu.",
+        "ratio": 12.549,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Rosteme spolu.",
+        "ratio": 7.295,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Jsme neziskový sportovní spolek, který podporuje sportovní lezení",
+        "ratio": 6.261,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "✉",
+        "ratio": 8.68,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "NAPIŠTE NÁM",
+        "ratio": 7.457,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 11.884,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 7.988,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 7.066,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "V pohybu. Společně. S radostí.",
+        "ratio": 6.979,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "POHYB · DŮVĚRA · SPOLEČNĚ",
+        "ratio": 8.9,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Naše poslání",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Naším cílem je vytvářet prostředí, ve kterém si děti a mládež moh",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Co děláme",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "01",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Lezecké kroužky",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pro děti od začátečníků po pokročilé.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "02",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Sportovní tréninky",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Zaměřujeme se na techniku, koordinaci, sílu a vytrvalost.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "03",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Klubové závody",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pořádáme klubové závody a kontrolní měření.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "SPOLEK A JEHO VEŘEJNÝ WEB",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Kontakt a údaje spolku",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Web",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "provozuje",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Jsme neziskový spolek zaměřený na podporu sportovního lezení a ho",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 9.589,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Oficiální název",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Právní forma",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Spolek",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "IČO",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "09666826",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Sídlo",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Karla Tájka 1501",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "250 01 Brandýs nad Labem-Stará Boleslav",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Vznik spolku",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "5. 12. 2020",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Spolkový rejstřík",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Městský soud v Praze",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Oddíl L, vložka 74063",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Ověřit spolek v oficiálním veřejném rejstříku",
+        "ratio": 9.589,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 9.589,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 8.717,
+        "threshold": 4.5,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "1366",
+    "minimum": 6.979,
+    "status": "PASS",
+    "details": [
+      {
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+        "ratio": 11.518,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 9.455,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "NEZISKOVÝ SPORTOVNÍ SPOLEK",
+        "ratio": 8.216,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Lezeme spolu.",
+        "ratio": 12.733,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Rosteme spolu.",
+        "ratio": 7.301,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Jsme neziskový sportovní spolek, který podporuje sportovní lezení",
+        "ratio": 8.821,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "✉",
+        "ratio": 8.945,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "NAPIŠTE NÁM",
+        "ratio": 7.761,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 12.397,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 8.329,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 7.507,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "V pohybu. Společně. S radostí.",
+        "ratio": 6.979,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "POHYB · DŮVĚRA · SPOLEČNĚ",
+        "ratio": 8.9,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Naše poslání",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Naším cílem je vytvářet prostředí, ve kterém si děti a mládež moh",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Co děláme",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "01",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Lezecké kroužky",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pro děti od začátečníků po pokročilé.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "02",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Sportovní tréninky",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Zaměřujeme se na techniku, koordinaci, sílu a vytrvalost.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "03",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Klubové závody",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pořádáme klubové závody a kontrolní měření.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "SPOLEK A JEHO VEŘEJNÝ WEB",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Kontakt a údaje spolku",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Web",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "provozuje",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Jsme neziskový spolek zaměřený na podporu sportovního lezení a ho",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 9.589,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Oficiální název",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Právní forma",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Spolek",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "IČO",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "09666826",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Sídlo",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Karla Tájka 1501",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "250 01 Brandýs nad Labem-Stará Boleslav",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Vznik spolku",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "5. 12. 2020",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Spolkový rejstřík",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Městský soud v Praze",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Oddíl L, vložka 74063",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Ověřit spolek v oficiálním veřejném rejstříku",
+        "ratio": 9.589,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 9.589,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 8.717,
+        "threshold": 4.5,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "1920",
+    "minimum": 7.179,
+    "status": "PASS",
+    "details": [
+      {
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+        "ratio": 11.245,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 9.561,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "NEZISKOVÝ SPORTOVNÍ SPOLEK",
+        "ratio": 8.109,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Lezeme spolu.",
+        "ratio": 13.969,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Rosteme spolu.",
+        "ratio": 8.448,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Jsme neziskový sportovní spolek, který podporuje sportovní lezení",
+        "ratio": 10.843,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "✉",
+        "ratio": 8.823,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "NAPIŠTE NÁM",
+        "ratio": 7.664,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 12.373,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 8.329,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 8.274,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "V pohybu. Společně. S radostí.",
+        "ratio": 7.179,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "POHYB · DŮVĚRA · SPOLEČNĚ",
+        "ratio": 8.9,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Naše poslání",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Naším cílem je vytvářet prostředí, ve kterém si děti a mládež moh",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Co děláme",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "01",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Lezecké kroužky",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pro děti od začátečníků po pokročilé.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "02",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Sportovní tréninky",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Zaměřujeme se na techniku, koordinaci, sílu a vytrvalost.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "03",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Klubové závody",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pořádáme klubové závody a kontrolní měření.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "SPOLEK A JEHO VEŘEJNÝ WEB",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Kontakt a údaje spolku",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Web",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "provozuje",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Jsme neziskový spolek zaměřený na podporu sportovního lezení a ho",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 9.589,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Oficiální název",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Právní forma",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Spolek",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "IČO",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "09666826",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Sídlo",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Karla Tájka 1501",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "250 01 Brandýs nad Labem-Stará Boleslav",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Vznik spolku",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "5. 12. 2020",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Spolkový rejstřík",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Městský soud v Praze",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Oddíl L, vložka 74063",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Ověřit spolek v oficiálním veřejném rejstříku",
+        "ratio": 9.589,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 9.589,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 8.717,
+        "threshold": 4.5,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "zoom200",
+    "minimum": 5.618,
+    "status": "PASS",
+    "details": [
+      {
+        "text": "OFICIÁLNÍ STRÁNKY KLUBU",
+        "ratio": 11.498,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 12.125,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "NEZISKOVÝ SPORTOVNÍ SPOLEK",
+        "ratio": 6.488,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Lezeme spolu.",
+        "ratio": 9.186,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Rosteme spolu.",
+        "ratio": 5.618,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Jsme neziskový sportovní spolek, který podporuje sportovní lezení",
+        "ratio": 7.561,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "✉",
+        "ratio": 8.214,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "NAPIŠTE NÁM",
+        "ratio": 6.861,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 10.943,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 7.227,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 7.08,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "V pohybu. Společně. S radostí.",
+        "ratio": 7.066,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "POHYB · DŮVĚRA · SPOLEČNĚ",
+        "ratio": 8.9,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Naše poslání",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Naším cílem je vytvářet prostředí, ve kterém si děti a mládež moh",
+        "ratio": 11.723,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Co děláme",
+        "ratio": 14.515,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "01",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Lezecké kroužky",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pro děti od začátečníků po pokročilé.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "02",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Sportovní tréninky",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Zaměřujeme se na techniku, koordinaci, sílu a vytrvalost.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "03",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Klubové závody",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Pořádáme klubové závody a kontrolní měření.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "SPOLEK A JEHO VEŘEJNÝ WEB",
+        "ratio": 7.945,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Kontakt a údaje spolku",
+        "ratio": 12.957,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Web",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklubbrandys.cz",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "provozuje",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Jsme neziskový spolek zaměřený na podporu sportovního lezení a ho",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "horoklub@email.cz",
+        "ratio": 9.589,
+        "threshold": 3,
+        "pass": true
+      },
+      {
+        "text": "Oficiální název",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Právní forma",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Spolek",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "IČO",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "09666826",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Sídlo",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Karla Tájka 1501",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "250 01 Brandýs nad Labem-Stará Boleslav",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Vznik spolku",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "5. 12. 2020",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Spolkový rejstřík",
+        "ratio": 7.781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Městský soud v Praze",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Oddíl L, vložka 74063",
+        "ratio": 10.465,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "Ověřit spolek v oficiálním veřejném rejstříku",
+        "ratio": 9.589,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "↗",
+        "ratio": 9.589,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "text": "© 2026 Horoklub Brandýs nad Labem, z.s.",
+        "ratio": 8.717,
+        "threshold": 4.5,
+        "pass": true
+      }
+    ]
+  }
+]

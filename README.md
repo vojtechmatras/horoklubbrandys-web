@@ -1,26 +1,21 @@
-# HOROKLUB – veřejná úvodní stránka
+# Horoklub Brandýs nad Labem – veřejná prezentace
 
-Statická stránka pro https://horoklubbrandys.cz v samostatném veřejném repozitáři `vojtechmatras/horoklubbrandys-web`.
-HTML/CSS bez JavaScriptu, databáze, cookies, analytiky, externích fontů a odkazů na interní aplikace.
+Statická HTML/CSS prezentace neziskového sportovního spolku pro https://horoklubbrandys.cz/.
+Bez JavaScriptu, formulářů, analytiky, cookies, externích fontů a runtime závislostí.
 
-## Produkční stav – 8. 12. 2026
+## Kandidát 23. 12. 2026
 
-**OVĚŘENO V PRODUKCI:** PR #1 sloučen z přesného kandidáta `37de54d7dda9ab1f6f729aca8efebbde2bf56d03`, release main `d0c72b1546a6b03657b6a06d8143ab509ed8d05d`. GitHub Pages SUCCESS; živá doména HTTP 200, shoda 5/5 souborů a 7/7 browser scénářů PASS.
-Souhlas vlastníka pokrývá obě změny po úspěšné kontrole; není potřeba jej opakovat.
+**READY_FOR_OWNER_APPROVAL / NOT_DEPLOYED.** Větev `draft/nonprofit-public-web-20261223` vychází z main `48d688a287505251a517986050c5ee9fcf8a7119`. Nahrazuje úvodní text skutečnou prezentací poslání, aktivit, kontaktu a ověřené identity spolku. Grafické soubory i CNAME zachovány. Žádné GDPR či OAuth návrhy z Draft PR #2 nejsou součástí tohoto kandidáta.
 
-- Originální pozadí z portálu výsledků: PNG blob `3d0dde1d6105c339b9849dcecde15ce53d85c6df`, beze změny bajtů.
-- Nové logo: deterministický převod originálu `Logo_velké.webp` 2048 × 1445 na bílou kresbu s průhledným pozadím. Bez změny tvaru, proporcí, rozlišení či CSS šířek 280/225 px.
-- Statická kontrola, browser technické kontroly 7/7 a přímá vizuální kontrola PASS. Oprava se týká pouze CSS pozadí; dítě bez nevhodného ořezu, kontrast všech měřených textů nejméně 4,597:1.
+[Checkpoint, ověření zdrojů, testy a náhledy](docs/NONPROFIT_PUBLIC_WEB_2026-12-23.md).
+Historický release 8. 12. zůstává v [původním protokolu](docs/RELEASE_2026-12-08.md); není důkazem vydání tohoto kandidáta.
 
-Podrobné důkazy, omezení, původ assetů a návratový bod jsou v [release checkpointu](docs/RELEASE_2026-12-08.md).
-Historický návrh v centrální dokumentaci není autoritativní zdroj této aplikace.
+## Kontroly
 
-## Lokální kontrola
-
-`python check_static.py` ověří statické reference a základní kontrakty. `python -m http.server 8000` spustí místní náhled na http://127.0.0.1:8000/.
-Skutečná vizuální kontrola se provádí samostatně v prohlížeči; statický PASS ji nenahrazuje.
+`python check_static.py --self-test` provede statické a negativní regresní kontroly.
+Lokální náhled lze spustit stávajícím statickým HTTP serverem, například `python -m http.server 8000`.
+Skutečný browser, snímky a kontrast jsou samostatné důkazy v checkpointu.
 
 ## Publikace
 
-Po splnění vizuální akceptace zkontrolovat přesný HEAD/base a souběh, sloučit pouze ověřený kandidát, ověřit GitHub Pages deployment a shodu živých souborů.
-Tato úprava nemění DNS, HTTPS, CNAME, HUB, CONTROL ani jiné aplikace.
+GitHub Pages má režim legacy, zdroj `main` / kořen, doménu `horoklubbrandys.cz` a vynucené HTTPS. Konfigurace nebyla měněna. Push této pracovní větve není nasazení. Merge ani publikace nyní nejsou schváleny; po případném výslovném souhlasu je nutná nová kontrola přesného kandidáta, souběhu, Pages deploymentu a živého obsahu.
