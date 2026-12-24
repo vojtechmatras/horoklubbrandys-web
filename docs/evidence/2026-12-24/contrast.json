@@ -1,0 +1,182 @@
+[
+  {
+    "name": "uvod-320",
+    "minimum": 4.617,
+    "status": "PASS"
+  },
+  {
+    "name": "o-nas-320",
+    "minimum": 6.764,
+    "status": "PASS"
+  },
+  {
+    "name": "krouzky-320",
+    "minimum": 6.638,
+    "status": "PASS"
+  },
+  {
+    "name": "aktivity-320",
+    "minimum": 6.68,
+    "status": "PASS"
+  },
+  {
+    "name": "kontakt-320",
+    "minimum": 6.645,
+    "status": "PASS"
+  },
+  {
+    "name": "dokumenty-320",
+    "minimum": 6.467,
+    "status": "PASS"
+  },
+  {
+    "name": "uvod-390",
+    "minimum": 4.752,
+    "status": "PASS"
+  },
+  {
+    "name": "o-nas-390",
+    "minimum": 6.443,
+    "status": "PASS"
+  },
+  {
+    "name": "krouzky-390",
+    "minimum": 6.631,
+    "status": "PASS"
+  },
+  {
+    "name": "aktivity-390",
+    "minimum": 6.744,
+    "status": "PASS"
+  },
+  {
+    "name": "kontakt-390",
+    "minimum": 6.205,
+    "status": "PASS"
+  },
+  {
+    "name": "dokumenty-390",
+    "minimum": 6.68,
+    "status": "PASS"
+  },
+  {
+    "name": "uvod-768",
+    "minimum": 5.193,
+    "status": "PASS"
+  },
+  {
+    "name": "o-nas-768",
+    "minimum": 5.805,
+    "status": "PASS"
+  },
+  {
+    "name": "krouzky-768",
+    "minimum": 5.779,
+    "status": "PASS"
+  },
+  {
+    "name": "aktivity-768",
+    "minimum": 5.779,
+    "status": "PASS"
+  },
+  {
+    "name": "kontakt-768",
+    "minimum": 5.805,
+    "status": "PASS"
+  },
+  {
+    "name": "dokumenty-768",
+    "minimum": 5.779,
+    "status": "PASS"
+  },
+  {
+    "name": "uvod-1366",
+    "minimum": 6.979,
+    "status": "PASS"
+  },
+  {
+    "name": "o-nas-1366",
+    "minimum": 6.979,
+    "status": "PASS"
+  },
+  {
+    "name": "krouzky-1366",
+    "minimum": 6.979,
+    "status": "PASS"
+  },
+  {
+    "name": "aktivity-1366",
+    "minimum": 6.979,
+    "status": "PASS"
+  },
+  {
+    "name": "kontakt-1366",
+    "minimum": 6.979,
+    "status": "PASS"
+  },
+  {
+    "name": "dokumenty-1366",
+    "minimum": 6.979,
+    "status": "PASS"
+  },
+  {
+    "name": "uvod-1920",
+    "minimum": 7.179,
+    "status": "PASS"
+  },
+  {
+    "name": "o-nas-1920",
+    "minimum": 7.264,
+    "status": "PASS"
+  },
+  {
+    "name": "krouzky-1920",
+    "minimum": 7.264,
+    "status": "PASS"
+  },
+  {
+    "name": "aktivity-1920",
+    "minimum": 7.264,
+    "status": "PASS"
+  },
+  {
+    "name": "kontakt-1920",
+    "minimum": 7.264,
+    "status": "PASS"
+  },
+  {
+    "name": "dokumenty-1920",
+    "minimum": 7.264,
+    "status": "PASS"
+  },
+  {
+    "name": "uvod-zoom200",
+    "minimum": 5.545,
+    "status": "PASS"
+  },
+  {
+    "name": "o-nas-zoom200",
+    "minimum": 6.546,
+    "status": "PASS"
+  },
+  {
+    "name": "krouzky-zoom200",
+    "minimum": 6.443,
+    "status": "PASS"
+  },
+  {
+    "name": "aktivity-zoom200",
+    "minimum": 6.443,
+    "status": "PASS"
+  },
+  {
+    "name": "kontakt-zoom200",
+    "minimum": 6.546,
+    "status": "PASS"
+  },
+  {
+    "name": "dokumenty-zoom200",
+    "minimum": 6.546,
+    "status": "PASS"
+  }
+]

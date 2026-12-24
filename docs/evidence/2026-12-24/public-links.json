@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1103233&typ=PLATNY",
+    "status": 200,
+    "verifiedAt": "2026-12-24T11:40:08.3466799Z"
+  },
+  {
+    "url": "https://or.justice.cz/ias/ui/vypis-sl-firma?subjektId=1103233",
+    "status": 200,
+    "verifiedAt": "2026-12-24T11:40:08.5060167Z"
+  },
+  {
+    "url": "https://ares.gov.cz/ekonomicke-subjekty/res/09666826",
+    "status": 200,
+    "verifiedAt": "2026-12-24T11:40:08.7254875Z"
+  }
+]
