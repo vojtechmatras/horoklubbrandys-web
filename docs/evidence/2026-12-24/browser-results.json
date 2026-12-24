@@ -1,0 +1,989 @@
+{
+  "browser": "159.0.4402.55",
+  "zoomMethod": "683x384 CSS px at DPR2: equivalent 200% reflow of 1366x768, not manual toolbar zoom",
+  "results": [
+    {
+      "name": "uvod-320",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 568,
+          "dpr": 1
+        },
+        "scrollWidth": 320,
+        "height": 3207,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "o-nas-320",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 568,
+          "dpr": 1
+        },
+        "scrollWidth": 320,
+        "height": 3499,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/o-nas/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "krouzky-320",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 568,
+          "dpr": 1
+        },
+        "scrollWidth": 320,
+        "height": 3579,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/krouzky/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "aktivity-320",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 568,
+          "dpr": 1
+        },
+        "scrollWidth": 320,
+        "height": 3582,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/aktivity/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "kontakt-320",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 568,
+          "dpr": 1
+        },
+        "scrollWidth": 320,
+        "height": 3187,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/kontakt/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "dokumenty-320",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 568,
+          "dpr": 1
+        },
+        "scrollWidth": 320,
+        "height": 2952,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/dokumenty/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "uvod-390",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1
+        },
+        "scrollWidth": 390,
+        "height": 2985,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "o-nas-390",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1
+        },
+        "scrollWidth": 390,
+        "height": 3092,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/o-nas/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "krouzky-390",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1
+        },
+        "scrollWidth": 390,
+        "height": 3059,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/krouzky/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "aktivity-390",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1
+        },
+        "scrollWidth": 390,
+        "height": 3098,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/aktivity/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "kontakt-390",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1
+        },
+        "scrollWidth": 390,
+        "height": 2790,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/kontakt/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "dokumenty-390",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1
+        },
+        "scrollWidth": 390,
+        "height": 2645,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/dokumenty/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "uvod-768",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024,
+          "dpr": 1
+        },
+        "scrollWidth": 768,
+        "height": 2677,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "o-nas-768",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024,
+          "dpr": 1
+        },
+        "scrollWidth": 768,
+        "height": 2577,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/o-nas/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "krouzky-768",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024,
+          "dpr": 1
+        },
+        "scrollWidth": 768,
+        "height": 2600,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/krouzky/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "aktivity-768",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024,
+          "dpr": 1
+        },
+        "scrollWidth": 768,
+        "height": 2578,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/aktivity/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "kontakt-768",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024,
+          "dpr": 1
+        },
+        "scrollWidth": 768,
+        "height": 2409,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/kontakt/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "dokumenty-768",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024,
+          "dpr": 1
+        },
+        "scrollWidth": 768,
+        "height": 2312,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/dokumenty/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "uvod-1366",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1366,
+          "height": 768,
+          "dpr": 1
+        },
+        "scrollWidth": 1366,
+        "height": 2414,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "o-nas-1366",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1366,
+          "height": 768,
+          "dpr": 1
+        },
+        "scrollWidth": 1366,
+        "height": 2439,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/o-nas/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "krouzky-1366",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1366,
+          "height": 768,
+          "dpr": 1
+        },
+        "scrollWidth": 1366,
+        "height": 2682,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/krouzky/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "aktivity-1366",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1366,
+          "height": 768,
+          "dpr": 1
+        },
+        "scrollWidth": 1366,
+        "height": 2598,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/aktivity/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "kontakt-1366",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1366,
+          "height": 768,
+          "dpr": 1
+        },
+        "scrollWidth": 1366,
+        "height": 2429,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/kontakt/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "dokumenty-1366",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1366,
+          "height": 768,
+          "dpr": 1
+        },
+        "scrollWidth": 1366,
+        "height": 2395,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/dokumenty/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "uvod-1920",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080,
+          "dpr": 1
+        },
+        "scrollWidth": 1920,
+        "height": 2414,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "o-nas-1920",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080,
+          "dpr": 1
+        },
+        "scrollWidth": 1920,
+        "height": 2439,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/o-nas/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "krouzky-1920",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080,
+          "dpr": 1
+        },
+        "scrollWidth": 1920,
+        "height": 2682,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/krouzky/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "aktivity-1920",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080,
+          "dpr": 1
+        },
+        "scrollWidth": 1920,
+        "height": 2598,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/aktivity/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "kontakt-1920",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080,
+          "dpr": 1
+        },
+        "scrollWidth": 1920,
+        "height": 2429,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/kontakt/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "dokumenty-1920",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080,
+          "dpr": 1
+        },
+        "scrollWidth": 1920,
+        "height": 2395,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4141414141414141,
+        "wallFit": "contain",
+        "current": "/dokumenty/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "uvod-zoom200",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 683,
+          "height": 384,
+          "dpr": 2
+        },
+        "scrollWidth": 683,
+        "height": 2413,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "o-nas-zoom200",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 683,
+          "height": 384,
+          "dpr": 2
+        },
+        "scrollWidth": 683,
+        "height": 2326,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/o-nas/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "krouzky-zoom200",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 683,
+          "height": 384,
+          "dpr": 2
+        },
+        "scrollWidth": 683,
+        "height": 2343,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/krouzky/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "aktivity-zoom200",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 683,
+          "height": 384,
+          "dpr": 2
+        },
+        "scrollWidth": 683,
+        "height": 2323,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/aktivity/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "kontakt-zoom200",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 683,
+          "height": 384,
+          "dpr": 2
+        },
+        "scrollWidth": 683,
+        "height": 2167,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/kontakt/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    },
+    {
+      "name": "dokumenty-zoom200",
+      "status": "PASS",
+      "metrics": {
+        "viewport": {
+          "width": 683,
+          "height": 384,
+          "dpr": 2
+        },
+        "scrollWidth": 683,
+        "height": 2051,
+        "images": true,
+        "favicon": [
+          48,
+          48
+        ],
+        "logoRatio": 1.4150943396226414,
+        "wallFit": "contain",
+        "current": "/dokumenty/",
+        "overflow": [],
+        "collisions": [],
+        "cssRules": 115,
+        "unsupportedCSS": [],
+        "keyboard": "PASS"
+      },
+      "errors": []
+    }
+  ],
+  "baseCommit": "e1374981ea2fc904c7961c9b604a6093c1282e0c",
+  "inputSha256": {
+    "index.html": "a797f7bca009a19d06ef4c47ace8abfbf71333674b33cb7acdb81205e79ca4ee",
+    "styles.css": "dca555fe1ed532d85f82f8c54d29b8c2b62ba053948bc3319413bf3c0a72a601",
+    "check_static.py": "35f27eba3a596a0b48b401c9698c3a797175f23d438c720bcfbf63361c6bb10b",
+    "o-nas/index.html": "cea2e7a3dafd5377aa0d2378e45b9a74e2448da88392c73dbba327096c3ee42a",
+    "krouzky/index.html": "1174db3657a38ef47a9182aaf47582c5ab489cf5e90136e803e549befac82f30",
+    "aktivity/index.html": "0d889342d9494540f4f218f33f7b5f09e20323ca27fc03183fc8c273daedf0dc",
+    "kontakt/index.html": "aa0f0081a50de1c050873ac93c2dcc74450495462adaec06883e2aaaee355d10",
+    "dokumenty/index.html": "f7e261e87130adb09f5cb3917370b4223059b6dbb045d21e69fbb6bdb6fd5bd8"
+  }
+}

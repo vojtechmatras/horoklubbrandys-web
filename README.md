@@ -1,21 +1,9 @@
-# Horoklub Brandýs nad Labem – veřejná prezentace
+# Horoklub Brandýs nad Labem – veřejný web
 
-Statická HTML/CSS prezentace neziskového sportovního spolku pro https://horoklubbrandys.cz/.
-Bez JavaScriptu, formulářů, analytiky, cookies, externích fontů a runtime závislostí.
+Statické HTML/CSS, původní lokální assets, GitHub Pages na horoklubbrandys.cz. Žádný framework nebo runtime JavaScript.
 
-## Kandidát 23. 12. 2026
+Aktuální připravený kandidát: [šestistránková prezentace – protokol, zdroje, testy a náhledy](docs/MULTIPAGE_PUBLIC_WEB_2026-12-24.md). **READY_FOR_OWNER_APPROVAL / NOT_DEPLOYED.** Příprava je samostatná větev z produkčního e137498; PR2 se nemění. Nové URL vyžadují samostatné schválení vydání.
 
-**READY_FOR_OWNER_APPROVAL / NOT_DEPLOYED.** Větev `draft/nonprofit-public-web-20261223` vychází z main `48d688a287505251a517986050c5ee9fcf8a7119`. Nahrazuje úvodní text skutečnou prezentací poslání, aktivit, kontaktu a ověřené identity spolku. Grafické soubory i CNAME zachovány. Žádné GDPR či OAuth návrhy z Draft PR #2 nejsou součástí tohoto kandidáta.
+Lokální regrese: `python check_static.py --self-test` (Python3.9+). Náhled spusťte existujícím statickým HTTP serverem z kořene repozitáře; navigace používá kořenové cesty.
 
-[Checkpoint, ověření zdrojů, testy a náhledy](docs/NONPROFIT_PUBLIC_WEB_2026-12-23.md).
-Historický release 8. 12. zůstává v [původním protokolu](docs/RELEASE_2026-12-08.md); není důkazem vydání tohoto kandidáta.
-
-## Kontroly
-
-`python check_static.py --self-test` provede statické a negativní regresní kontroly.
-Lokální náhled lze spustit stávajícím statickým HTTP serverem, například `python -m http.server 8000`.
-Skutečný browser, snímky a kontrast jsou samostatné důkazy v checkpointu.
-
-## Publikace
-
-GitHub Pages má režim legacy, zdroj `main` / kořen, doménu `horoklubbrandys.cz` a vynucené HTTPS. Konfigurace nebyla měněna. Push této pracovní větve není nasazení. Merge ani publikace nyní nejsou schváleny; po případném výslovném souhlasu je nutná nová kontrola přesného kandidáta, souběhu, Pages deploymentu a živého obsahu.
+Předchozí vydání: [přípravný protokol23.12.](docs/NONPROFIT_PUBLIC_WEB_2026-12-23.md); skutečný produkční release e137498 a Pages51418548066 jsou doloženy [centrálním release checkpointem](https://github.com/vojtechmatras/horoklub-dokumentace/blob/847fc0cf1786ccfa447fb40e36e5f0c41669fdf9/project-memory/AREA_10_PUBLIC_PRESENTATION.md). Historické protokoly se nepřepisují.
